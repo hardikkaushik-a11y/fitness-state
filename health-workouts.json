@@ -2,32 +2,563 @@
   "data" : {
     "workouts" : [
       {
-        "location" : "Indoor",
-        "stepCadence" : {
-          "units" : "count\/min",
-          "qty" : 2.1852393657782163
-        },
+        "end" : "2026-12-10 10:30:53 +0530",
         "id" : "46DD4A59-E691-4BF6-9DD5-8237042ACCEA",
-        "heartRate" : {
-          "min" : {
-            "qty" : 69,
+        "start" : "2026-12-10 09:16:18 +0530",
+        "totalEnergy" : {
+          "qty" : 1902.2307200922492,
+          "units" : "kJ"
+        },
+        "duration" : 4475.4822529554367,
+        "heartRateData" : [
+          {
+            "Min" : 78,
+            "units" : "count\/min",
+            "date" : "2026-12-10 09:16:00 +0530",
+            "Avg" : 86.428571428571431,
+            "Max" : 99,
+            "source" : "Bluetooth Device"
+          },
+          {
+            "date" : "2026-12-10 09:17:00 +0530",
+            "Avg" : 82.416666666666671,
+            "Min" : 70,
+            "source" : "Bluetooth Device",
+            "units" : "count\/min",
+            "Max" : 104
+          },
+          {
+            "date" : "2026-12-10 09:18:00 +0530",
+            "Max" : 107,
+            "Avg" : 92.333333333333329,
+            "source" : "Bluetooth Device",
+            "Min" : 81,
             "units" : "count\/min"
           },
-          "max" : {
+          {
+            "Avg" : 80.583333333333329,
+            "Max" : 89,
+            "Min" : 76,
+            "source" : "Bluetooth Device",
             "units" : "count\/min",
-            "qty" : 142
+            "date" : "2026-12-10 09:19:00 +0530"
           },
-          "avg" : {
-            "qty" : 99.191520989320608,
+          {
+            "Max" : 85,
+            "Avg" : 74.461538461538467,
+            "Min" : 69,
+            "date" : "2026-12-10 09:20:00 +0530",
+            "units" : "count\/min",
+            "source" : "Bluetooth Device"
+          },
+          {
+            "date" : "2026-12-10 09:21:00 +0530",
+            "Avg" : 98.181818181818187,
+            "Max" : 119,
+            "source" : "Bluetooth Device",
+            "units" : "count\/min",
+            "Min" : 74
+          },
+          {
+            "units" : "count\/min",
+            "source" : "Bluetooth Device",
+            "Min" : 78,
+            "Avg" : 87.25,
+            "date" : "2026-12-10 09:22:00 +0530",
+            "Max" : 93
+          },
+          {
+            "units" : "count\/min",
+            "Avg" : 73.166666666666671,
+            "Min" : 70,
+            "source" : "Bluetooth Device",
+            "date" : "2026-12-10 09:23:00 +0530",
+            "Max" : 78
+          },
+          {
+            "units" : "count\/min",
+            "Avg" : 85.083333333333329,
+            "Min" : 73,
+            "Max" : 102,
+            "source" : "Bluetooth Device",
+            "date" : "2026-12-10 09:24:00 +0530"
+          },
+          {
+            "Avg" : 100.66666666666667,
+            "Max" : 114,
+            "units" : "count\/min",
+            "date" : "2026-12-10 09:25:00 +0530",
+            "Min" : 82,
+            "source" : "Bluetooth Device"
+          },
+          {
+            "date" : "2026-12-10 09:26:00 +0530",
+            "Min" : 97,
+            "source" : "Bluetooth Device",
+            "Max" : 111,
+            "units" : "count\/min",
+            "Avg" : 104.53846153846153
+          },
+          {
+            "Min" : 80,
+            "source" : "Bluetooth Device",
+            "Avg" : 86,
+            "Max" : 93,
+            "units" : "count\/min",
+            "date" : "2026-12-10 09:27:00 +0530"
+          },
+          {
+            "Min" : 87,
+            "Max" : 121,
+            "Avg" : 101.83333333333333,
+            "source" : "Bluetooth Device",
+            "units" : "count\/min",
+            "date" : "2026-12-10 09:28:00 +0530"
+          },
+          {
+            "Max" : 119,
+            "Avg" : 101.75,
+            "units" : "count\/min",
+            "date" : "2026-12-10 09:29:00 +0530",
+            "source" : "Bluetooth Device",
+            "Min" : 94
+          },
+          {
+            "units" : "count\/min",
+            "Min" : 79,
+            "Avg" : 83.545454545454547,
+            "source" : "Bluetooth Device",
+            "Max" : 100,
+            "date" : "2026-12-10 09:30:00 +0530"
+          },
+          {
+            "Min" : 74,
+            "Avg" : 75.92307692307692,
+            "source" : "Bluetooth Device",
+            "date" : "2026-12-10 09:31:00 +0530",
+            "units" : "count\/min",
+            "Max" : 78
+          },
+          {
+            "Max" : 120,
+            "units" : "count\/min",
+            "Avg" : 97.583333333333329,
+            "date" : "2026-12-10 09:32:00 +0530",
+            "source" : "Bluetooth Device",
+            "Min" : 86
+          },
+          {
+            "source" : "Bluetooth Device",
+            "units" : "count\/min",
+            "date" : "2026-12-10 09:33:00 +0530",
+            "Avg" : 89.090909090909093,
+            "Min" : 81,
+            "Max" : 97
+          },
+          {
+            "source" : "Bluetooth Device",
+            "Min" : 81,
+            "units" : "count\/min",
+            "date" : "2026-12-10 09:34:00 +0530",
+            "Avg" : 83.25,
+            "Max" : 85
+          },
+          {
+            "Avg" : 79.416666666666671,
+            "date" : "2026-12-10 09:35:00 +0530",
+            "Max" : 81,
+            "Min" : 76,
+            "source" : "Bluetooth Device",
+            "units" : "count\/min"
+          },
+          {
+            "Max" : 100,
+            "source" : "Bluetooth Device",
+            "Min" : 89,
+            "units" : "count\/min",
+            "Avg" : 93.166666666666671,
+            "date" : "2026-12-10 09:36:00 +0530"
+          },
+          {
+            "date" : "2026-12-10 09:37:00 +0530",
+            "Min" : 85,
+            "source" : "Bluetooth Device",
+            "units" : "count\/min",
+            "Avg" : 101.90909090909091,
+            "Max" : 119
+          },
+          {
+            "date" : "2026-12-10 09:38:00 +0530",
+            "units" : "count\/min",
+            "source" : "Bluetooth Device",
+            "Max" : 131,
+            "Min" : 95,
+            "Avg" : 112.45454545454545
+          },
+          {
+            "Avg" : 115.92307692307692,
+            "source" : "Bluetooth Device",
+            "Min" : 103,
+            "Max" : 136,
+            "units" : "count\/min",
+            "date" : "2026-12-10 09:39:00 +0530"
+          },
+          {
+            "Max" : 93,
+            "Min" : 89,
+            "date" : "2026-12-10 09:40:00 +0530",
+            "Avg" : 91.666666666666671,
+            "units" : "count\/min",
+            "source" : "Bluetooth Device"
+          },
+          {
+            "date" : "2026-12-10 09:41:00 +0530",
+            "Min" : 85,
+            "Max" : 109,
+            "Avg" : 96.5,
+            "source" : "Bluetooth Device",
+            "units" : "count\/min"
+          },
+          {
+            "Min" : 83,
+            "Max" : 89,
+            "units" : "count\/min",
+            "source" : "Bluetooth Device",
+            "Avg" : 86.272727272727266,
+            "date" : "2026-12-10 09:42:00 +0530"
+          },
+          {
+            "source" : "Bluetooth Device",
+            "Avg" : 89.384615384615387,
+            "date" : "2026-12-10 09:43:00 +0530",
+            "Min" : 84,
+            "Max" : 106,
+            "units" : "count\/min"
+          },
+          {
+            "units" : "count\/min",
+            "date" : "2026-12-10 09:44:00 +0530",
+            "Max" : 127,
+            "source" : "Bluetooth Device",
+            "Min" : 92,
+            "Avg" : 107.90000000000001
+          },
+          {
+            "Min" : 95,
+            "source" : "Bluetooth Device",
+            "units" : "count\/min",
+            "Avg" : 96.583333333333329,
+            "date" : "2026-12-10 09:45:00 +0530",
+            "Max" : 99
+          },
+          {
+            "Max" : 102,
+            "units" : "count\/min",
+            "source" : "Bluetooth Device",
+            "Avg" : 97.15384615384616,
+            "date" : "2026-12-10 09:46:00 +0530",
+            "Min" : 91
+          },
+          {
+            "Min" : 87,
+            "Max" : 101,
+            "date" : "2026-12-10 09:47:00 +0530",
+            "source" : "Bluetooth Device",
+            "Avg" : 94.818181818181813,
+            "units" : "count\/min"
+          },
+          {
+            "Min" : 74,
+            "date" : "2026-12-10 09:48:00 +0530",
+            "Avg" : 83.5,
+            "Max" : 95,
+            "source" : "Bluetooth Device",
+            "units" : "count\/min"
+          },
+          {
+            "Min" : 97,
+            "Max" : 126,
+            "date" : "2026-12-10 09:49:00 +0530",
+            "source" : "Bluetooth Device",
+            "units" : "count\/min",
+            "Avg" : 109.3
+          },
+          {
+            "source" : "Bluetooth Device",
+            "date" : "2026-12-10 09:50:00 +0530",
+            "Avg" : 106,
+            "Max" : 116,
+            "units" : "count\/min",
+            "Min" : 95
+          },
+          {
+            "Min" : 90,
+            "Avg" : 93.272727272727266,
+            "source" : "Bluetooth Device",
+            "Max" : 98,
+            "units" : "count\/min",
+            "date" : "2026-12-10 09:51:00 +0530"
+          },
+          {
+            "Avg" : 85.692307692307693,
+            "Max" : 91,
+            "date" : "2026-12-10 09:52:00 +0530",
+            "Min" : 83,
+            "units" : "count\/min",
+            "source" : "Bluetooth Device"
+          },
+          {
+            "date" : "2026-12-10 09:53:00 +0530",
+            "source" : "Bluetooth Device",
+            "Min" : 89,
+            "units" : "count\/min",
+            "Avg" : 120.88888888888889,
+            "Max" : 137
+          },
+          {
+            "Max" : 137,
+            "source" : "Bluetooth Device",
+            "units" : "count\/min",
+            "date" : "2026-12-10 09:54:00 +0530",
+            "Avg" : 125.54545454545455,
+            "Min" : 115
+          },
+          {
+            "date" : "2026-12-10 09:55:00 +0530",
+            "Max" : 115,
+            "Min" : 101,
+            "source" : "Bluetooth Device",
+            "units" : "count\/min",
+            "Avg" : 107.61538461538461
+          },
+          {
+            "units" : "count\/min",
+            "Min" : 105,
+            "date" : "2026-12-10 09:56:00 +0530",
+            "Avg" : 111.36363636363636,
+            "Max" : 139,
+            "source" : "Bluetooth Device"
+          },
+          {
+            "Avg" : 129.63636363636363,
+            "Min" : 118,
+            "source" : "Bluetooth Device",
+            "date" : "2026-12-10 09:57:00 +0530",
+            "units" : "count\/min",
+            "Max" : 141
+          },
+          {
+            "source" : "Bluetooth Device",
+            "units" : "count\/min",
+            "date" : "2026-12-10 09:58:00 +0530",
+            "Avg" : 115.76923076923077,
+            "Max" : 126,
+            "Min" : 103
+          },
+          {
+            "Max" : 115,
+            "Min" : 90,
+            "date" : "2026-12-10 09:59:00 +0530",
+            "Avg" : 102.41666666666667,
+            "source" : "Bluetooth Device",
+            "units" : "count\/min"
+          },
+          {
+            "date" : "2026-12-10 10:00:00 +0530",
+            "units" : "count\/min",
+            "Avg" : 107.18181818181819,
+            "Max" : 115,
+            "source" : "Bluetooth Device",
+            "Min" : 99
+          },
+          {
+            "units" : "count\/min",
+            "date" : "2026-12-10 10:01:00 +0530",
+            "Avg" : 127.75,
+            "Min" : 118,
+            "source" : "Bluetooth Device",
+            "Max" : 142
+          },
+          {
+            "date" : "2026-12-10 10:02:00 +0530",
+            "Avg" : 130.30769230769232,
+            "units" : "count\/min",
+            "Max" : 137,
+            "source" : "Bluetooth Device",
+            "Min" : 125
+          },
+          {
+            "source" : "Bluetooth Device",
+            "date" : "2026-12-10 10:03:00 +0530",
+            "Min" : 110,
+            "Avg" : 120.81818181818181,
+            "units" : "count\/min",
+            "Max" : 124
+          },
+          {
+            "Max" : 133,
+            "date" : "2026-12-10 10:04:00 +0530",
+            "units" : "count\/min",
+            "source" : "Bluetooth Device",
+            "Avg" : 123.46153846153847,
+            "Min" : 112
+          },
+          {
+            "Avg" : 109.55555555555556,
+            "source" : "Bluetooth Device",
+            "date" : "2026-12-10 10:05:00 +0530",
+            "Min" : 105,
+            "Max" : 121,
             "units" : "count\/min"
           }
+        ],
+        "metadata" : {
+          "HEVY_CLIENT_ID_WORKOUT_METADATA_KEY" : "9a23848b-224f-4cd7-b451-4cb4da932fd0",
+          "HKWorkoutBrandName" : "Full Body Day 1 — Chest"
+        },
+        "source" : {
+          "identifier" : "com.hevyapp.hevy",
+          "name" : "Hevy"
+        },
+        "activities" : [
+          {
+            "index" : 1,
+            "configuration" : {
+              "swimmingLocationType" : "unknown",
+              "locationType" : "indoor"
+            },
+            "end" : "2026-12-10 10:30:53 +0530",
+            "activityTypeCode" : 50,
+            "boundaryKind" : "interval",
+            "start" : "2026-12-10 09:16:18 +0530",
+            "activityType" : "traditional_strength_training",
+            "elapsedDuration" : 4475.4822529554367,
+            "boundaryOrigin" : "recordedActivity",
+            "activeDuration" : 4475.4822529554367,
+            "duration" : 4475.4822529554367,
+            "metrics" : {
+              "heartRateAverage" : {
+                "qty" : 99.191520989320608,
+                "units" : "bpm",
+                "origin" : "activityStatistics"
+              },
+              "activeEnergy" : {
+                "origin" : "activityStatistics",
+                "units" : "kcal",
+                "qty" : 374.50205355933298
+              },
+              "heartRateMaximum" : {
+                "units" : "bpm",
+                "origin" : "activityStatistics",
+                "qty" : 142
+              },
+              "heartRateMinimum" : {
+                "units" : "bpm",
+                "origin" : "activityStatistics",
+                "qty" : 69
+              }
+            },
+            "id" : "46DD4A59-E691-4BF6-9DD5-8237042ACCEA"
+          }
+        ],
+        "avgHeartRate" : {
+          "qty" : 99.191520989320608,
+          "units" : "count\/min"
+        },
+        "maxHeartRate" : {
+          "qty" : 142,
+          "units" : "count\/min"
+        },
+        "stepCount" : [
+          {
+            "source" : "Hardik’s iPhone",
+            "units" : "count",
+            "qty" : 9,
+            "date" : "2026-12-10 09:27:00 +0530"
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "qty" : 2.7084281880287651,
+            "units" : "count",
+            "date" : "2026-12-10 09:45:00 +0530"
+          },
+          {
+            "date" : "2026-12-10 09:46:00 +0530",
+            "qty" : 6.7985032140135955,
+            "source" : "Hardik’s iPhone",
+            "units" : "count"
+          },
+          {
+            "units" : "count",
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-10 09:47:00 +0530",
+            "qty" : 6.7985032140135955
+          },
+          {
+            "date" : "2026-12-10 09:48:00 +0530",
+            "qty" : 6.7985032140135955,
+            "units" : "count",
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "date" : "2026-12-10 09:49:00 +0530",
+            "units" : "count",
+            "source" : "Hardik’s iPhone",
+            "qty" : 6.7985032140135964
+          },
+          {
+            "date" : "2026-12-10 09:50:00 +0530",
+            "qty" : 6.7985032140135981,
+            "source" : "Hardik’s iPhone",
+            "units" : "count"
+          },
+          {
+            "date" : "2026-12-10 09:51:00 +0530",
+            "source" : "Hardik’s iPhone",
+            "units" : "count",
+            "qty" : 6.7985032140135981
+          },
+          {
+            "qty" : 6.7985032140135955,
+            "date" : "2026-12-10 09:52:00 +0530",
+            "source" : "Hardik’s iPhone",
+            "units" : "count"
+          },
+          {
+            "qty" : 6.7985032140135964,
+            "date" : "2026-12-10 09:53:00 +0530",
+            "units" : "count",
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "date" : "2026-12-10 09:54:00 +0530",
+            "source" : "Hardik’s iPhone",
+            "units" : "count",
+            "qty" : 4.9035460998624743
+          },
+          {
+            "qty" : 76.59523535016406,
+            "date" : "2026-12-10 10:06:00 +0530",
+            "units" : "count",
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "units" : "count",
+            "date" : "2026-12-10 10:07:00 +0530",
+            "source" : "Hardik’s iPhone",
+            "qty" : 15.40476464983594
+          }
+        ],
+        "activeEnergyBurned" : {
+          "units" : "kJ",
+          "qty" : 1566.9165920922492
         },
         "activeEnergy" : [
           {
-            "source" : "Hardik’s iPhone",
-            "units" : "kJ",
             "qty" : 0.82609349407873445,
-            "date" : "2026-12-10 09:25:00 +0530"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-10 09:25:00 +0530",
+            "units" : "kJ"
           },
           {
             "qty" : 19.557422202135395,
@@ -38,116 +569,116 @@
           {
             "source" : "Hardik’s iPhone",
             "units" : "kJ",
-            "qty" : 19.535810313390886,
-            "date" : "2026-12-10 09:27:00 +0530"
+            "date" : "2026-12-10 09:27:00 +0530",
+            "qty" : 19.535810313390886
           },
           {
+            "qty" : 21.214588917732119,
             "units" : "kJ",
             "source" : "Hardik’s iPhone",
-            "qty" : 21.214588917732119,
             "date" : "2026-12-10 09:28:00 +0530"
           },
           {
-            "qty" : 20.660444781544495,
+            "date" : "2026-12-10 09:29:00 +0530",
             "units" : "kJ",
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-10 09:29:00 +0530"
+            "qty" : 20.660444781544495
           },
           {
             "source" : "Hardik’s iPhone",
-            "units" : "kJ",
+            "date" : "2026-12-10 09:30:00 +0530",
             "qty" : 19.545193108347753,
-            "date" : "2026-12-10 09:30:00 +0530"
+            "units" : "kJ"
           },
           {
+            "source" : "Hardik’s iPhone",
+            "units" : "kJ",
             "date" : "2026-12-10 09:31:00 +0530",
-            "units" : "kJ",
-            "qty" : 19.541437524885694,
-            "source" : "Hardik’s iPhone"
+            "qty" : 19.541437524885694
           },
           {
             "units" : "kJ",
-            "date" : "2026-12-10 09:32:00 +0530",
             "source" : "Hardik’s iPhone",
-            "qty" : 21.80487330803971
+            "qty" : 21.80487330803971,
+            "date" : "2026-12-10 09:32:00 +0530"
           },
           {
-            "source" : "Hardik’s iPhone",
             "qty" : 19.545365767866162,
             "units" : "kJ",
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-10 09:33:00 +0530"
           },
           {
             "date" : "2026-12-10 09:34:00 +0530",
-            "qty" : 19.538066696292063,
+            "source" : "Hardik’s iPhone",
+            "units" : "kJ",
+            "qty" : 19.538066696292063
+          },
+          {
+            "qty" : 19.536252510498837,
+            "date" : "2026-12-10 09:35:00 +0530",
+            "units" : "kJ",
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "date" : "2026-12-10 09:36:00 +0530",
+            "qty" : 21.880360710769093,
+            "units" : "kJ",
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "qty" : 19.787891901983144,
+            "date" : "2026-12-10 09:37:00 +0530",
             "source" : "Hardik’s iPhone",
             "units" : "kJ"
           },
           {
-            "units" : "kJ",
-            "qty" : 19.536252510498837,
-            "date" : "2026-12-10 09:35:00 +0530",
-            "source" : "Hardik’s iPhone"
-          },
-          {
-            "source" : "Hardik’s iPhone",
-            "qty" : 21.880360710769093,
-            "units" : "kJ",
-            "date" : "2026-12-10 09:36:00 +0530"
-          },
-          {
-            "date" : "2026-12-10 09:37:00 +0530",
             "source" : "Hardik’s iPhone",
             "units" : "kJ",
-            "qty" : 19.787891901983144
-          },
-          {
-            "qty" : 24.327367098169081,
-            "units" : "kJ",
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-10 09:38:00 +0530"
+            "date" : "2026-12-10 09:38:00 +0530",
+            "qty" : 24.327367098169081
           },
           {
             "qty" : 24.752838466604057,
-            "units" : "kJ",
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-10 09:39:00 +0530"
+            "date" : "2026-12-10 09:39:00 +0530",
+            "units" : "kJ"
           },
           {
+            "units" : "kJ",
             "qty" : 19.541465663930907,
             "date" : "2026-12-10 09:40:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "units" : "kJ"
+            "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 19.526287533731811,
             "units" : "kJ",
             "date" : "2026-12-10 09:41:00 +0530",
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "qty" : 19.526287533731811
           },
           {
+            "qty" : 19.532300655313648,
             "source" : "Hardik’s iPhone",
             "date" : "2026-12-10 09:42:00 +0530",
-            "units" : "kJ",
-            "qty" : 19.532300655313648
-          },
-          {
-            "source" : "Hardik’s iPhone",
-            "qty" : 19.52642978327486,
-            "date" : "2026-12-10 09:43:00 +0530",
             "units" : "kJ"
           },
           {
             "source" : "Hardik’s iPhone",
-            "units" : "kJ",
-            "date" : "2026-12-10 09:44:00 +0530",
-            "qty" : 23.054967876777557
+            "date" : "2026-12-10 09:43:00 +0530",
+            "qty" : 19.52642978327486,
+            "units" : "kJ"
           },
           {
-            "units" : "kJ",
-            "date" : "2026-12-10 09:45:00 +0530",
+            "date" : "2026-12-10 09:44:00 +0530",
+            "qty" : 23.054967876777557,
+            "source" : "Hardik’s iPhone",
+            "units" : "kJ"
+          },
+          {
             "qty" : 20.01038756515279,
-            "source" : "Hardik’s iPhone"
+            "date" : "2026-12-10 09:45:00 +0530",
+            "source" : "Hardik’s iPhone",
+            "units" : "kJ"
           },
           {
             "source" : "Hardik’s iPhone",
@@ -156,34 +687,34 @@
             "units" : "kJ"
           },
           {
-            "qty" : 19.537515780007421,
-            "date" : "2026-12-10 09:47:00 +0530",
+            "source" : "Hardik’s iPhone",
             "units" : "kJ",
-            "source" : "Hardik’s iPhone"
+            "date" : "2026-12-10 09:47:00 +0530",
+            "qty" : 19.537515780007421
           },
           {
             "source" : "Hardik’s iPhone",
-            "units" : "kJ",
             "qty" : 19.936692629353153,
+            "units" : "kJ",
             "date" : "2026-12-10 09:48:00 +0530"
           },
           {
             "units" : "kJ",
-            "source" : "Hardik’s iPhone",
             "date" : "2026-12-10 09:49:00 +0530",
+            "source" : "Hardik’s iPhone",
             "qty" : 23.531395212937493
           },
           {
-            "qty" : 19.727062142795749,
             "date" : "2026-12-10 09:50:00 +0530",
             "source" : "Hardik’s iPhone",
+            "qty" : 19.727062142795749,
             "units" : "kJ"
           },
           {
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-10 09:51:00 +0530",
             "qty" : 19.526177819759397,
-            "units" : "kJ"
+            "source" : "Hardik’s iPhone",
+            "units" : "kJ",
+            "date" : "2026-12-10 09:51:00 +0530"
           },
           {
             "date" : "2026-12-10 09:52:00 +0530",
@@ -193,69 +724,69 @@
           },
           {
             "units" : "kJ",
-            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-10 09:53:00 +0530",
             "qty" : 27.999507470324492,
-            "date" : "2026-12-10 09:53:00 +0530"
+            "source" : "Hardik’s iPhone"
           },
           {
-            "units" : "kJ",
+            "qty" : 29.949659332829551,
             "date" : "2026-12-10 09:54:00 +0530",
             "source" : "Hardik’s iPhone",
-            "qty" : 29.949659332829551
+            "units" : "kJ"
           },
           {
+            "date" : "2026-12-10 09:55:00 +0530",
             "source" : "Hardik’s iPhone",
             "qty" : 20.044917721354246,
-            "units" : "kJ",
-            "date" : "2026-12-10 09:55:00 +0530"
+            "units" : "kJ"
           },
           {
-            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-10 09:56:00 +0530",
             "qty" : 22.330438985323791,
             "units" : "kJ",
-            "date" : "2026-12-10 09:56:00 +0530"
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "qty" : 32.489844931809692,
+            "units" : "kJ",
+            "date" : "2026-12-10 09:57:00 +0530"
+          },
+          {
+            "date" : "2026-12-10 09:58:00 +0530",
+            "source" : "Hardik’s iPhone",
+            "qty" : 26.218603233150741,
+            "units" : "kJ"
           },
           {
             "source" : "Hardik’s iPhone",
             "units" : "kJ",
-            "date" : "2026-12-10 09:57:00 +0530",
-            "qty" : 32.489844931809692
-          },
-          {
-            "qty" : 26.218603233150741,
-            "date" : "2026-12-10 09:58:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "units" : "kJ"
-          },
-          {
-            "source" : "Hardik’s iPhone",
             "date" : "2026-12-10 09:59:00 +0530",
-            "qty" : 20.534727655586725,
-            "units" : "kJ"
+            "qty" : 20.534727655586725
           },
           {
             "date" : "2026-12-10 10:00:00 +0530",
-            "units" : "kJ",
-            "source" : "Hardik’s iPhone",
-            "qty" : 20.434599023652545
-          },
-          {
-            "qty" : 32.579089381099408,
-            "date" : "2026-12-10 10:01:00 +0530",
+            "qty" : 20.434599023652545,
             "units" : "kJ",
             "source" : "Hardik’s iPhone"
           },
           {
             "units" : "kJ",
             "source" : "Hardik’s iPhone",
+            "date" : "2026-12-10 10:01:00 +0530",
+            "qty" : 32.579089381099408
+          },
+          {
             "qty" : 35.394464643393896,
+            "source" : "Hardik’s iPhone",
+            "units" : "kJ",
             "date" : "2026-12-10 10:02:00 +0530"
           },
           {
-            "qty" : 29.470171427308085,
-            "units" : "kJ",
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-10 10:03:00 +0530"
+            "date" : "2026-12-10 10:03:00 +0530",
+            "units" : "kJ",
+            "qty" : 29.470171427308085
           },
           {
             "units" : "kJ",
@@ -264,223 +795,229 @@
             "qty" : 29.82900259316677
           },
           {
+            "date" : "2026-12-10 10:05:00 +0530",
             "units" : "kJ",
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-10 10:05:00 +0530",
             "qty" : 21.311544633940251
           },
           {
-            "qty" : 19.513176135543553,
-            "units" : "kJ",
+            "date" : "2026-12-10 10:06:00 +0530",
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-10 10:06:00 +0530"
+            "units" : "kJ",
+            "qty" : 19.513176135543553
           },
           {
+            "date" : "2026-12-10 10:07:00 +0530",
+            "source" : "Hardik’s iPhone",
             "qty" : 18.967041344571754,
-            "source" : "Hardik’s iPhone",
-            "units" : "kJ",
-            "date" : "2026-12-10 10:07:00 +0530"
+            "units" : "kJ"
           },
           {
+            "source" : "Hardik’s iPhone",
             "units" : "kJ",
             "qty" : 18.960442254145068,
-            "source" : "Hardik’s iPhone",
             "date" : "2026-12-10 10:08:00 +0530"
           },
           {
-            "units" : "kJ",
-            "date" : "2026-12-10 10:09:00 +0530",
             "qty" : 18.948854643699505,
-            "source" : "Hardik’s iPhone"
-          },
-          {
-            "date" : "2026-12-10 10:10:00 +0530",
-            "qty" : 18.971984460599927,
-            "units" : "kJ",
-            "source" : "Hardik’s iPhone"
-          },
-          {
             "source" : "Hardik’s iPhone",
-            "units" : "kJ",
-            "qty" : 18.954934946639902,
-            "date" : "2026-12-10 10:11:00 +0530"
-          },
-          {
-            "source" : "Hardik’s iPhone",
-            "qty" : 18.958328401251304,
-            "date" : "2026-12-10 10:12:00 +0530",
+            "date" : "2026-12-10 10:09:00 +0530",
             "units" : "kJ"
           },
           {
-            "units" : "kJ",
-            "date" : "2026-12-10 10:13:00 +0530",
+            "qty" : 18.971984460599927,
             "source" : "Hardik’s iPhone",
-            "qty" : 18.944222363751447
+            "units" : "kJ",
+            "date" : "2026-12-10 10:10:00 +0530"
           },
           {
+            "date" : "2026-12-10 10:11:00 +0530",
+            "units" : "kJ",
+            "source" : "Hardik’s iPhone",
+            "qty" : 18.954934946639902
+          },
+          {
+            "units" : "kJ",
+            "source" : "Hardik’s iPhone",
+            "qty" : 18.958328401251304,
+            "date" : "2026-12-10 10:12:00 +0530"
+          },
+          {
+            "qty" : 18.944222363751447,
+            "units" : "kJ",
+            "date" : "2026-12-10 10:13:00 +0530",
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "units" : "kJ",
             "qty" : 18.977495168861712,
             "source" : "Hardik’s iPhone",
-            "units" : "kJ",
             "date" : "2026-12-10 10:14:00 +0530"
           },
           {
+            "units" : "kJ",
             "qty" : 18.988630412528867,
-            "date" : "2026-12-10 10:15:00 +0530",
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-10 10:15:00 +0530"
+          },
+          {
+            "qty" : 18.992246358409272,
+            "date" : "2026-12-10 10:16:00 +0530",
             "source" : "Hardik’s iPhone",
             "units" : "kJ"
           },
           {
-            "qty" : 18.992246358409272,
             "source" : "Hardik’s iPhone",
             "units" : "kJ",
-            "date" : "2026-12-10 10:16:00 +0530"
+            "qty" : 18.970809279659242,
+            "date" : "2026-12-10 10:17:00 +0530"
           },
           {
-            "date" : "2026-12-10 10:17:00 +0530",
-            "source" : "Hardik’s iPhone",
+            "qty" : 18.999007000286586,
             "units" : "kJ",
-            "qty" : 18.970809279659242
-          },
-          {
-            "units" : "kJ",
-            "source" : "Hardik’s iPhone",
             "date" : "2026-12-10 10:18:00 +0530",
-            "qty" : 18.999007000286586
+            "source" : "Hardik’s iPhone"
           },
           {
-            "units" : "kJ",
-            "source" : "Hardik’s iPhone",
             "qty" : 18.994024731193136,
-            "date" : "2026-12-10 10:19:00 +0530"
+            "units" : "kJ",
+            "date" : "2026-12-10 10:19:00 +0530",
+            "source" : "Hardik’s iPhone"
           },
           {
             "date" : "2026-12-10 10:20:00 +0530",
             "source" : "Hardik’s iPhone",
-            "units" : "kJ",
-            "qty" : 18.979635466453711
-          },
-          {
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-10 10:21:00 +0530",
-            "qty" : 18.986963702566459,
+            "qty" : 18.979635466453711,
             "units" : "kJ"
           },
           {
+            "date" : "2026-12-10 10:21:00 +0530",
             "units" : "kJ",
-            "qty" : 19.007159152738762,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-10 10:22:00 +0530"
+            "qty" : 18.986963702566459,
+            "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 18.992508785745144,
+            "qty" : 19.007159152738762,
+            "date" : "2026-12-10 10:22:00 +0530",
             "units" : "kJ",
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "units" : "kJ",
+            "qty" : 18.992508785745144,
             "date" : "2026-12-10 10:23:00 +0530",
             "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 19.003115104820878,
             "date" : "2026-12-10 10:24:00 +0530",
+            "qty" : 19.003115104820878,
             "source" : "Hardik’s iPhone",
             "units" : "kJ"
           },
           {
             "qty" : 18.983140801473763,
+            "units" : "kJ",
             "date" : "2026-12-10 10:25:00 +0530",
-            "units" : "kJ",
             "source" : "Hardik’s iPhone"
           },
           {
             "units" : "kJ",
-            "qty" : 18.970570211972987,
-            "date" : "2026-12-10 10:26:00 +0530",
-            "source" : "Hardik’s iPhone"
-          },
-          {
-            "units" : "kJ",
-            "qty" : 18.958154392294198,
-            "date" : "2026-12-10 10:27:00 +0530",
-            "source" : "Hardik’s iPhone"
-          },
-          {
-            "date" : "2026-12-10 10:28:00 +0530",
             "source" : "Hardik’s iPhone",
+            "qty" : 18.970570211972987,
+            "date" : "2026-12-10 10:26:00 +0530"
+          },
+          {
+            "qty" : 18.958154392294198,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-10 10:27:00 +0530",
+            "units" : "kJ"
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-10 10:28:00 +0530",
             "qty" : 18.975024113690758,
             "units" : "kJ"
           },
           {
-            "qty" : 18.979248762490254,
-            "date" : "2026-12-10 10:29:00 +0530",
+            "units" : "kJ",
             "source" : "Hardik’s iPhone",
-            "units" : "kJ"
+            "qty" : 18.979248762490254,
+            "date" : "2026-12-10 10:29:00 +0530"
           },
           {
-            "date" : "2026-12-10 10:30:00 +0530",
-            "qty" : 14.584916866300027,
+            "source" : "Hardik’s iPhone",
             "units" : "kJ",
-            "source" : "Hardik’s iPhone"
+            "date" : "2026-12-10 10:30:00 +0530",
+            "qty" : 14.584916866300027
           }
         ],
-        "start" : "2026-12-10 09:16:18 +0530",
+        "name" : "Traditional Strength Training",
+        "stepCadence" : {
+          "units" : "count\/min",
+          "qty" : 2.1852393657782163
+        },
+        "location" : "Indoor",
+        "isIndoor" : true,
         "basalEnergy" : [
           {
             "units" : "kJ",
-            "source" : "Hardik’s iPhone",
             "qty" : 0.44176685018177347,
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-10 09:25:00 +0530"
           },
           {
-            "units" : "kJ",
+            "source" : "Hardik’s iPhone",
             "qty" : 5.1833833603677197,
-            "date" : "2026-12-10 09:26:00 +0530",
+            "units" : "kJ",
+            "date" : "2026-12-10 09:26:00 +0530"
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-10 09:27:00 +0530",
+            "qty" : 5.1831990884910413,
+            "units" : "kJ"
+          },
+          {
+            "date" : "2026-12-10 09:28:00 +0530",
+            "units" : "kJ",
+            "qty" : 5.1934158988312555,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "qty" : 5.2023057195690523,
+            "units" : "kJ",
+            "date" : "2026-12-10 09:29:00 +0530",
             "source" : "Hardik’s iPhone"
           },
           {
             "source" : "Hardik’s iPhone",
-            "units" : "kJ",
-            "date" : "2026-12-10 09:27:00 +0530",
-            "qty" : 5.1831990884910413
-          },
-          {
-            "qty" : 5.1934158988312555,
-            "date" : "2026-12-10 09:28:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "units" : "kJ"
-          },
-          {
-            "units" : "kJ",
-            "source" : "Hardik’s iPhone",
-            "qty" : 5.2023057195690523,
-            "date" : "2026-12-10 09:29:00 +0530"
-          },
-          {
-            "units" : "kJ",
+            "qty" : 5.2002053605147314,
             "date" : "2026-12-10 09:30:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 5.2002053605147314
+            "units" : "kJ"
           },
           {
             "date" : "2026-12-10 09:31:00 +0530",
+            "qty" : 5.2045034614017203,
             "source" : "Hardik’s iPhone",
-            "units" : "kJ",
-            "qty" : 5.2045034614017203
-          },
-          {
-            "qty" : 5.1919226398296718,
-            "units" : "kJ",
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-10 09:32:00 +0530"
-          },
-          {
-            "date" : "2026-12-10 09:33:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 5.200251345210587,
             "units" : "kJ"
           },
           {
+            "date" : "2026-12-10 09:32:00 +0530",
+            "source" : "Hardik’s iPhone",
+            "units" : "kJ",
+            "qty" : 5.1919226398296718
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "units" : "kJ",
+            "qty" : 5.200251345210587,
+            "date" : "2026-12-10 09:33:00 +0530"
+          },
+          {
+            "units" : "kJ",
             "qty" : 5.1784794253238449,
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-10 09:34:00 +0530",
-            "units" : "kJ"
+            "date" : "2026-12-10 09:34:00 +0530"
           },
           {
             "source" : "Hardik’s iPhone",
@@ -489,81 +1026,81 @@
             "qty" : 5.1719014689471017
           },
           {
-            "units" : "kJ",
-            "date" : "2026-12-10 09:36:00 +0530",
+            "source" : "Hardik’s iPhone",
             "qty" : 5.1877853551294573,
-            "source" : "Hardik’s iPhone"
+            "date" : "2026-12-10 09:36:00 +0530",
+            "units" : "kJ"
           },
           {
-            "date" : "2026-12-10 09:37:00 +0530",
+            "source" : "Hardik’s iPhone",
+            "units" : "kJ",
             "qty" : 5.1834764965080771,
-            "source" : "Hardik’s iPhone",
-            "units" : "kJ"
+            "date" : "2026-12-10 09:37:00 +0530"
           },
           {
-            "date" : "2026-12-10 09:38:00 +0530",
+            "source" : "Hardik’s iPhone",
             "qty" : 5.1960791344146608,
-            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-10 09:38:00 +0530",
             "units" : "kJ"
           },
           {
-            "qty" : 5.1560205638870054,
-            "date" : "2026-12-10 09:39:00 +0530",
             "units" : "kJ",
-            "source" : "Hardik’s iPhone"
+            "qty" : 5.1560205638870054,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-10 09:39:00 +0530"
+          },
+          {
+            "date" : "2026-12-10 09:40:00 +0530",
+            "source" : "Hardik’s iPhone",
+            "qty" : 5.131067131453686,
+            "units" : "kJ"
           },
           {
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-10 09:40:00 +0530",
-            "units" : "kJ",
-            "qty" : 5.131067131453686
-          },
-          {
             "qty" : 5.1604366999386269,
             "units" : "kJ",
-            "source" : "Hardik’s iPhone",
             "date" : "2026-12-10 09:41:00 +0530"
           },
           {
-            "date" : "2026-12-10 09:42:00 +0530",
-            "source" : "Hardik’s iPhone",
             "units" : "kJ",
-            "qty" : 5.1628791896061514
+            "qty" : 5.1628791896061514,
+            "date" : "2026-12-10 09:42:00 +0530",
+            "source" : "Hardik’s iPhone"
           },
           {
-            "source" : "Hardik’s iPhone",
             "qty" : 5.2027350880078798,
             "units" : "kJ",
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-10 09:43:00 +0530"
           },
           {
-            "source" : "Hardik’s iPhone",
-            "qty" : 5.1924826565171118,
             "units" : "kJ",
-            "date" : "2026-12-10 09:44:00 +0530"
+            "date" : "2026-12-10 09:44:00 +0530",
+            "source" : "Hardik’s iPhone",
+            "qty" : 5.1924826565171118
           },
           {
-            "date" : "2026-12-10 09:45:00 +0530",
-            "units" : "kJ",
             "qty" : 5.1627901395748932,
-            "source" : "Hardik’s iPhone"
-          },
-          {
             "source" : "Hardik’s iPhone",
             "units" : "kJ",
-            "qty" : 5.1782537628888115,
-            "date" : "2026-12-10 09:46:00 +0530"
+            "date" : "2026-12-10 09:45:00 +0530"
           },
           {
-            "qty" : 5.1788456363582664,
             "units" : "kJ",
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-10 09:46:00 +0530",
+            "qty" : 5.1782537628888115
+          },
+          {
             "date" : "2026-12-10 09:47:00 +0530",
-            "source" : "Hardik’s iPhone"
+            "qty" : 5.1788456363582664,
+            "source" : "Hardik’s iPhone",
+            "units" : "kJ"
           },
           {
             "qty" : 5.1611684403118003,
-            "units" : "kJ",
             "date" : "2026-12-10 09:48:00 +0530",
+            "units" : "kJ",
             "source" : "Hardik’s iPhone"
           },
           {
@@ -574,801 +1111,264 @@
           },
           {
             "units" : "kJ",
+            "date" : "2026-12-10 09:50:00 +0530",
             "qty" : 5.1954623743686899,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-10 09:50:00 +0530"
+            "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 5.1868157092096325,
             "date" : "2026-12-10 09:51:00 +0530",
             "source" : "Hardik’s iPhone",
+            "qty" : 5.1868157092096325,
             "units" : "kJ"
           },
           {
-            "date" : "2026-12-10 09:52:00 +0530",
             "source" : "Hardik’s iPhone",
+            "date" : "2026-12-10 09:52:00 +0530",
             "qty" : 5.1915090782772575,
             "units" : "kJ"
           },
           {
             "qty" : 5.1997578682193195,
-            "source" : "Hardik’s iPhone",
             "date" : "2026-12-10 09:53:00 +0530",
+            "source" : "Hardik’s iPhone",
             "units" : "kJ"
           },
           {
-            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-10 09:54:00 +0530",
+            "units" : "kJ",
             "qty" : 5.186467567458088,
-            "units" : "kJ",
-            "date" : "2026-12-10 09:54:00 +0530"
+            "source" : "Hardik’s iPhone"
           },
           {
-            "date" : "2026-12-10 09:55:00 +0530",
-            "units" : "kJ",
             "source" : "Hardik’s iPhone",
-            "qty" : 5.1669128346412787
+            "qty" : 5.1669128346412787,
+            "units" : "kJ",
+            "date" : "2026-12-10 09:55:00 +0530"
           },
           {
+            "date" : "2026-12-10 09:56:00 +0530",
             "units" : "kJ",
             "qty" : 5.1789412516087454,
-            "date" : "2026-12-10 09:56:00 +0530",
             "source" : "Hardik’s iPhone"
           },
           {
             "date" : "2026-12-10 09:57:00 +0530",
+            "qty" : 5.1581623177434803,
             "units" : "kJ",
-            "source" : "Hardik’s iPhone",
-            "qty" : 5.1581623177434803
-          },
-          {
-            "date" : "2026-12-10 09:58:00 +0530",
-            "qty" : 5.1747259508087735,
-            "source" : "Hardik’s iPhone",
-            "units" : "kJ"
-          },
-          {
-            "units" : "kJ",
-            "source" : "Hardik’s iPhone",
-            "qty" : 5.3711177364726401,
-            "date" : "2026-12-10 09:59:00 +0530"
-          },
-          {
-            "date" : "2026-12-10 10:00:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "units" : "kJ",
-            "qty" : 5.1699458462776811
-          },
-          {
-            "units" : "kJ",
-            "date" : "2026-12-10 10:01:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 5.1916029288519585
-          },
-          {
-            "units" : "kJ",
-            "date" : "2026-12-10 10:02:00 +0530",
-            "qty" : 5.2749124414879667,
             "source" : "Hardik’s iPhone"
           },
           {
+            "date" : "2026-12-10 09:58:00 +0530",
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-10 10:03:00 +0530",
             "units" : "kJ",
-            "qty" : 5.2038907980598603
+            "qty" : 5.1747259508087735
+          },
+          {
+            "units" : "kJ",
+            "date" : "2026-12-10 09:59:00 +0530",
+            "source" : "Hardik’s iPhone",
+            "qty" : 5.3711177364726401
+          },
+          {
+            "units" : "kJ",
+            "date" : "2026-12-10 10:00:00 +0530",
+            "source" : "Hardik’s iPhone",
+            "qty" : 5.1699458462776811
           },
           {
             "source" : "Hardik’s iPhone",
+            "units" : "kJ",
+            "date" : "2026-12-10 10:01:00 +0530",
+            "qty" : 5.1916029288519585
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-10 10:02:00 +0530",
+            "units" : "kJ",
+            "qty" : 5.2749124414879667
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "qty" : 5.2038907980598603,
+            "date" : "2026-12-10 10:03:00 +0530",
+            "units" : "kJ"
+          },
+          {
             "units" : "kJ",
             "qty" : 5.1910843779152192,
-            "date" : "2026-12-10 10:04:00 +0530"
+            "date" : "2026-12-10 10:04:00 +0530",
+            "source" : "Hardik’s iPhone"
           },
           {
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-10 10:05:00 +0530",
             "qty" : 5.187349523556426,
-            "units" : "kJ"
+            "source" : "Hardik’s iPhone",
+            "units" : "kJ",
+            "date" : "2026-12-10 10:05:00 +0530"
           },
           {
             "date" : "2026-12-10 10:06:00 +0530",
-            "qty" : 5.2014855046577138,
+            "units" : "kJ",
             "source" : "Hardik’s iPhone",
+            "qty" : 5.2014855046577138
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "qty" : 5.1778174218326294,
+            "date" : "2026-12-10 10:07:00 +0530",
             "units" : "kJ"
           },
           {
             "units" : "kJ",
-            "source" : "Hardik’s iPhone",
-            "qty" : 5.1778174218326294,
-            "date" : "2026-12-10 10:07:00 +0530"
-          },
-          {
             "date" : "2026-12-10 10:08:00 +0530",
-            "units" : "kJ",
             "source" : "Hardik’s iPhone",
             "qty" : 5.1617685070536323
           },
           {
-            "units" : "kJ",
-            "source" : "Hardik’s iPhone",
             "qty" : 5.1427877739142369,
+            "source" : "Hardik’s iPhone",
+            "units" : "kJ",
             "date" : "2026-12-10 10:09:00 +0530"
           },
           {
-            "qty" : 5.1403388173153672,
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-10 10:10:00 +0530",
-            "units" : "kJ"
+            "units" : "kJ",
+            "qty" : 5.1403388173153672,
+            "date" : "2026-12-10 10:10:00 +0530"
           },
           {
             "date" : "2026-12-10 10:11:00 +0530",
+            "units" : "kJ",
             "source" : "Hardik’s iPhone",
-            "qty" : 5.1748477380263891,
-            "units" : "kJ"
+            "qty" : 5.1748477380263891
           },
           {
             "qty" : 5.1475900989464121,
-            "source" : "Hardik’s iPhone",
+            "units" : "kJ",
             "date" : "2026-12-10 10:12:00 +0530",
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "qty" : 5.1495363008883439,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-10 10:13:00 +0530",
             "units" : "kJ"
           },
           {
+            "source" : "Hardik’s iPhone",
             "units" : "kJ",
-            "date" : "2026-12-10 10:13:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 5.1495363008883439
-          },
-          {
-            "source" : "Hardik’s iPhone",
             "qty" : 5.1546374646226898,
-            "units" : "kJ",
             "date" : "2026-12-10 10:14:00 +0530"
           },
           {
-            "date" : "2026-12-10 10:15:00 +0530",
-            "source" : "Hardik’s iPhone",
             "qty" : 5.131853960179976,
-            "units" : "kJ"
+            "units" : "kJ",
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-10 10:15:00 +0530"
           },
           {
-            "source" : "Hardik’s iPhone",
+            "units" : "kJ",
             "qty" : 5.1065186862980854,
-            "units" : "kJ",
-            "date" : "2026-12-10 10:16:00 +0530"
+            "date" : "2026-12-10 10:16:00 +0530",
+            "source" : "Hardik’s iPhone"
           },
           {
+            "units" : "kJ",
             "qty" : 5.1580612911341266,
-            "source" : "Hardik’s iPhone",
             "date" : "2026-12-10 10:17:00 +0530",
-            "units" : "kJ"
+            "source" : "Hardik’s iPhone"
           },
           {
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-10 10:18:00 +0530",
+            "qty" : 5.112657176244503,
             "units" : "kJ",
-            "qty" : 5.112657176244503
+            "date" : "2026-12-10 10:18:00 +0530"
           },
           {
             "qty" : 5.0698207365651342,
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-10 10:19:00 +0530",
-            "units" : "kJ"
+            "units" : "kJ",
+            "date" : "2026-12-10 10:19:00 +0530"
           },
           {
-            "source" : "Hardik’s iPhone",
             "qty" : 5.147331628591771,
-            "date" : "2026-12-10 10:20:00 +0530",
-            "units" : "kJ"
-          },
-          {
-            "date" : "2026-12-10 10:21:00 +0530",
             "source" : "Hardik’s iPhone",
-            "qty" : 5.1295328716892366,
-            "units" : "kJ"
+            "units" : "kJ",
+            "date" : "2026-12-10 10:20:00 +0530"
           },
           {
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-10 10:21:00 +0530",
+            "units" : "kJ",
+            "qty" : 5.1295328716892366
+          },
+          {
+            "units" : "kJ",
             "source" : "Hardik’s iPhone",
             "date" : "2026-12-10 10:22:00 +0530",
-            "qty" : 5.1089074056532482,
-            "units" : "kJ"
+            "qty" : 5.1089074056532482
           },
           {
-            "source" : "Hardik’s iPhone",
             "units" : "kJ",
+            "date" : "2026-12-10 10:23:00 +0530",
             "qty" : 5.1163777549423513,
-            "date" : "2026-12-10 10:23:00 +0530"
+            "source" : "Hardik’s iPhone"
           },
           {
             "units" : "kJ",
-            "qty" : 5.1131197165813633,
             "date" : "2026-12-10 10:24:00 +0530",
+            "qty" : 5.1131197165813633,
             "source" : "Hardik’s iPhone"
           },
           {
             "date" : "2026-12-10 10:25:00 +0530",
             "source" : "Hardik’s iPhone",
-            "units" : "kJ",
-            "qty" : 5.1421840335653322
-          },
-          {
-            "units" : "kJ",
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-10 10:26:00 +0530",
-            "qty" : 5.1463629286765187
-          },
-          {
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-10 10:27:00 +0530",
-            "qty" : 5.1966083253450392,
+            "qty" : 5.1421840335653322,
             "units" : "kJ"
           },
           {
+            "qty" : 5.1463629286765187,
+            "date" : "2026-12-10 10:26:00 +0530",
+            "source" : "Hardik’s iPhone",
+            "units" : "kJ"
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "qty" : 5.1966083253450392,
+            "date" : "2026-12-10 10:27:00 +0530",
+            "units" : "kJ"
+          },
+          {
+            "units" : "kJ",
             "qty" : 5.1380690467648211,
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-10 10:28:00 +0530",
-            "units" : "kJ"
+            "date" : "2026-12-10 10:28:00 +0530"
           },
           {
             "date" : "2026-12-10 10:29:00 +0530",
             "source" : "Hardik’s iPhone",
-            "units" : "kJ",
-            "qty" : 5.1255282093885137
+            "qty" : 5.1255282093885137,
+            "units" : "kJ"
           },
           {
+            "qty" : 3.9457846316782472,
             "source" : "Hardik’s iPhone",
-            "units" : "kJ",
             "date" : "2026-12-10 10:30:00 +0530",
-            "qty" : 3.9457846316782472
+            "units" : "kJ"
           }
         ],
-        "activeEnergyBurned" : {
-          "qty" : 1566.9165920922492,
-          "units" : "kJ"
-        },
-        "stepCount" : [
-          {
-            "source" : "Hardik’s iPhone",
-            "units" : "count",
-            "qty" : 9,
-            "date" : "2026-12-10 09:27:00 +0530"
+        "heartRate" : {
+          "min" : {
+            "qty" : 69,
+            "units" : "count\/min"
           },
-          {
-            "qty" : 2.7084281880287651,
-            "source" : "Hardik’s iPhone",
-            "units" : "count",
-            "date" : "2026-12-10 09:45:00 +0530"
+          "avg" : {
+            "qty" : 99.191520989320608,
+            "units" : "count\/min"
           },
-          {
-            "qty" : 6.7985032140135955,
-            "date" : "2026-12-10 09:46:00 +0530",
-            "units" : "count",
-            "source" : "Hardik’s iPhone"
-          },
-          {
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-10 09:47:00 +0530",
-            "qty" : 6.7985032140135955,
-            "units" : "count"
-          },
-          {
-            "date" : "2026-12-10 09:48:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 6.7985032140135955,
-            "units" : "count"
-          },
-          {
-            "date" : "2026-12-10 09:49:00 +0530",
-            "qty" : 6.7985032140135964,
-            "units" : "count",
-            "source" : "Hardik’s iPhone"
-          },
-          {
-            "date" : "2026-12-10 09:50:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 6.7985032140135981,
-            "units" : "count"
-          },
-          {
-            "qty" : 6.7985032140135981,
-            "units" : "count",
-            "date" : "2026-12-10 09:51:00 +0530",
-            "source" : "Hardik’s iPhone"
-          },
-          {
-            "units" : "count",
-            "source" : "Hardik’s iPhone",
-            "qty" : 6.7985032140135955,
-            "date" : "2026-12-10 09:52:00 +0530"
-          },
-          {
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-10 09:53:00 +0530",
-            "qty" : 6.7985032140135964,
-            "units" : "count"
-          },
-          {
-            "qty" : 4.9035460998624743,
-            "date" : "2026-12-10 09:54:00 +0530",
-            "units" : "count",
-            "source" : "Hardik’s iPhone"
-          },
-          {
-            "units" : "count",
-            "date" : "2026-12-10 10:06:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 76.59523535016406
-          },
-          {
-            "source" : "Hardik’s iPhone",
-            "units" : "count",
-            "qty" : 15.40476464983594,
-            "date" : "2026-12-10 10:07:00 +0530"
+          "max" : {
+            "units" : "count\/min",
+            "qty" : 142
           }
-        ],
-        "metadata" : {
-          "HEVY_CLIENT_ID_WORKOUT_METADATA_KEY" : "9a23848b-224f-4cd7-b451-4cb4da932fd0",
-          "HKWorkoutBrandName" : "Full Body Day 1 — Chest"
-        },
-        "activities" : [
-          {
-            "elapsedDuration" : 4475.4822529554367,
-            "index" : 1,
-            "boundaryKind" : "interval",
-            "boundaryOrigin" : "recordedActivity",
-            "start" : "2026-12-10 09:16:18 +0530",
-            "metrics" : {
-              "heartRateMaximum" : {
-                "origin" : "activityStatistics",
-                "qty" : 142,
-                "units" : "bpm"
-              },
-              "activeEnergy" : {
-                "origin" : "activityStatistics",
-                "qty" : 374.50205355933298,
-                "units" : "kcal"
-              },
-              "heartRateMinimum" : {
-                "qty" : 69,
-                "origin" : "activityStatistics",
-                "units" : "bpm"
-              },
-              "heartRateAverage" : {
-                "qty" : 99.191520989320608,
-                "origin" : "activityStatistics",
-                "units" : "bpm"
-              }
-            },
-            "activeDuration" : 4475.4822529554367,
-            "end" : "2026-12-10 10:30:53 +0530",
-            "configuration" : {
-              "locationType" : "indoor",
-              "swimmingLocationType" : "unknown"
-            },
-            "id" : "46DD4A59-E691-4BF6-9DD5-8237042ACCEA",
-            "activityType" : "traditional_strength_training",
-            "activityTypeCode" : 50,
-            "duration" : 4475.4822529554367
-          }
-        ],
-        "avgHeartRate" : {
-          "qty" : 99.191520989320608,
-          "units" : "count\/min"
-        },
-        "duration" : 4475.4822529554367,
-        "totalEnergy" : {
-          "qty" : 1902.2307200922492,
-          "units" : "kJ"
-        },
-        "isIndoor" : true,
-        "end" : "2026-12-10 10:30:53 +0530",
-        "name" : "Traditional Strength Training",
-        "maxHeartRate" : {
-          "qty" : 142,
-          "units" : "count\/min"
-        },
-        "heartRateData" : [
-          {
-            "Max" : 99,
-            "Min" : 78,
-            "source" : "Bluetooth Device",
-            "units" : "count\/min",
-            "date" : "2026-12-10 09:16:00 +0530",
-            "Avg" : 86.428571428571431
-          },
-          {
-            "Avg" : 82.416666666666671,
-            "Min" : 70,
-            "source" : "Bluetooth Device",
-            "date" : "2026-12-10 09:17:00 +0530",
-            "Max" : 104,
-            "units" : "count\/min"
-          },
-          {
-            "Min" : 81,
-            "date" : "2026-12-10 09:18:00 +0530",
-            "source" : "Bluetooth Device",
-            "units" : "count\/min",
-            "Avg" : 92.333333333333329,
-            "Max" : 107
-          },
-          {
-            "Max" : 89,
-            "Avg" : 80.583333333333329,
-            "date" : "2026-12-10 09:19:00 +0530",
-            "units" : "count\/min",
-            "source" : "Bluetooth Device",
-            "Min" : 76
-          },
-          {
-            "Max" : 85,
-            "source" : "Bluetooth Device",
-            "date" : "2026-12-10 09:20:00 +0530",
-            "units" : "count\/min",
-            "Min" : 69,
-            "Avg" : 74.461538461538467
-          },
-          {
-            "source" : "Bluetooth Device",
-            "units" : "count\/min",
-            "Min" : 74,
-            "Avg" : 98.181818181818187,
-            "Max" : 119,
-            "date" : "2026-12-10 09:21:00 +0530"
-          },
-          {
-            "Avg" : 87.25,
-            "date" : "2026-12-10 09:22:00 +0530",
-            "Max" : 93,
-            "Min" : 78,
-            "source" : "Bluetooth Device",
-            "units" : "count\/min"
-          },
-          {
-            "date" : "2026-12-10 09:23:00 +0530",
-            "Max" : 78,
-            "source" : "Bluetooth Device",
-            "units" : "count\/min",
-            "Min" : 70,
-            "Avg" : 73.166666666666671
-          },
-          {
-            "Max" : 102,
-            "date" : "2026-12-10 09:24:00 +0530",
-            "Avg" : 85.083333333333329,
-            "Min" : 73,
-            "source" : "Bluetooth Device",
-            "units" : "count\/min"
-          },
-          {
-            "units" : "count\/min",
-            "Min" : 82,
-            "date" : "2026-12-10 09:25:00 +0530",
-            "source" : "Bluetooth Device",
-            "Avg" : 100.66666666666667,
-            "Max" : 114
-          },
-          {
-            "units" : "count\/min",
-            "Avg" : 104.53846153846153,
-            "Min" : 97,
-            "Max" : 111,
-            "source" : "Bluetooth Device",
-            "date" : "2026-12-10 09:26:00 +0530"
-          },
-          {
-            "date" : "2026-12-10 09:27:00 +0530",
-            "Max" : 93,
-            "Avg" : 86,
-            "Min" : 80,
-            "source" : "Bluetooth Device",
-            "units" : "count\/min"
-          },
-          {
-            "date" : "2026-12-10 09:28:00 +0530",
-            "Min" : 87,
-            "Max" : 121,
-            "units" : "count\/min",
-            "Avg" : 101.83333333333333,
-            "source" : "Bluetooth Device"
-          },
-          {
-            "Avg" : 101.75,
-            "units" : "count\/min",
-            "date" : "2026-12-10 09:29:00 +0530",
-            "Min" : 94,
-            "Max" : 119,
-            "source" : "Bluetooth Device"
-          },
-          {
-            "source" : "Bluetooth Device",
-            "units" : "count\/min",
-            "Max" : 100,
-            "date" : "2026-12-10 09:30:00 +0530",
-            "Avg" : 83.545454545454547,
-            "Min" : 79
-          },
-          {
-            "date" : "2026-12-10 09:31:00 +0530",
-            "source" : "Bluetooth Device",
-            "Min" : 74,
-            "units" : "count\/min",
-            "Avg" : 75.92307692307692,
-            "Max" : 78
-          },
-          {
-            "Avg" : 97.583333333333329,
-            "date" : "2026-12-10 09:32:00 +0530",
-            "source" : "Bluetooth Device",
-            "Min" : 86,
-            "units" : "count\/min",
-            "Max" : 120
-          },
-          {
-            "date" : "2026-12-10 09:33:00 +0530",
-            "source" : "Bluetooth Device",
-            "Max" : 97,
-            "Avg" : 89.090909090909093,
-            "Min" : 81,
-            "units" : "count\/min"
-          },
-          {
-            "Min" : 81,
-            "Avg" : 83.25,
-            "Max" : 85,
-            "date" : "2026-12-10 09:34:00 +0530",
-            "source" : "Bluetooth Device",
-            "units" : "count\/min"
-          },
-          {
-            "Min" : 76,
-            "Max" : 81,
-            "source" : "Bluetooth Device",
-            "Avg" : 79.416666666666671,
-            "units" : "count\/min",
-            "date" : "2026-12-10 09:35:00 +0530"
-          },
-          {
-            "units" : "count\/min",
-            "date" : "2026-12-10 09:36:00 +0530",
-            "Min" : 89,
-            "Avg" : 93.166666666666671,
-            "Max" : 100,
-            "source" : "Bluetooth Device"
-          },
-          {
-            "date" : "2026-12-10 09:37:00 +0530",
-            "Avg" : 101.90909090909091,
-            "Min" : 85,
-            "Max" : 119,
-            "source" : "Bluetooth Device",
-            "units" : "count\/min"
-          },
-          {
-            "date" : "2026-12-10 09:38:00 +0530",
-            "Min" : 95,
-            "Max" : 131,
-            "Avg" : 112.45454545454545,
-            "source" : "Bluetooth Device",
-            "units" : "count\/min"
-          },
-          {
-            "Min" : 103,
-            "Avg" : 115.92307692307692,
-            "date" : "2026-12-10 09:39:00 +0530",
-            "Max" : 136,
-            "source" : "Bluetooth Device",
-            "units" : "count\/min"
-          },
-          {
-            "Min" : 89,
-            "date" : "2026-12-10 09:40:00 +0530",
-            "source" : "Bluetooth Device",
-            "units" : "count\/min",
-            "Max" : 93,
-            "Avg" : 91.666666666666671
-          },
-          {
-            "Avg" : 96.5,
-            "date" : "2026-12-10 09:41:00 +0530",
-            "Min" : 85,
-            "source" : "Bluetooth Device",
-            "Max" : 109,
-            "units" : "count\/min"
-          },
-          {
-            "units" : "count\/min",
-            "source" : "Bluetooth Device",
-            "Max" : 89,
-            "Avg" : 86.272727272727266,
-            "Min" : 83,
-            "date" : "2026-12-10 09:42:00 +0530"
-          },
-          {
-            "Min" : 84,
-            "source" : "Bluetooth Device",
-            "units" : "count\/min",
-            "date" : "2026-12-10 09:43:00 +0530",
-            "Max" : 106,
-            "Avg" : 89.384615384615387
-          },
-          {
-            "Min" : 92,
-            "source" : "Bluetooth Device",
-            "units" : "count\/min",
-            "Avg" : 107.90000000000001,
-            "date" : "2026-12-10 09:44:00 +0530",
-            "Max" : 127
-          },
-          {
-            "Min" : 95,
-            "source" : "Bluetooth Device",
-            "units" : "count\/min",
-            "Max" : 99,
-            "date" : "2026-12-10 09:45:00 +0530",
-            "Avg" : 96.583333333333329
-          },
-          {
-            "Avg" : 97.15384615384616,
-            "Max" : 102,
-            "Min" : 91,
-            "date" : "2026-12-10 09:46:00 +0530",
-            "units" : "count\/min",
-            "source" : "Bluetooth Device"
-          },
-          {
-            "date" : "2026-12-10 09:47:00 +0530",
-            "Avg" : 94.818181818181813,
-            "Min" : 87,
-            "source" : "Bluetooth Device",
-            "units" : "count\/min",
-            "Max" : 101
-          },
-          {
-            "Avg" : 83.5,
-            "date" : "2026-12-10 09:48:00 +0530",
-            "Min" : 74,
-            "units" : "count\/min",
-            "source" : "Bluetooth Device",
-            "Max" : 95
-          },
-          {
-            "Min" : 97,
-            "Max" : 126,
-            "Avg" : 109.3,
-            "source" : "Bluetooth Device",
-            "date" : "2026-12-10 09:49:00 +0530",
-            "units" : "count\/min"
-          },
-          {
-            "source" : "Bluetooth Device",
-            "units" : "count\/min",
-            "Avg" : 106,
-            "Min" : 95,
-            "date" : "2026-12-10 09:50:00 +0530",
-            "Max" : 116
-          },
-          {
-            "Max" : 98,
-            "source" : "Bluetooth Device",
-            "date" : "2026-12-10 09:51:00 +0530",
-            "units" : "count\/min",
-            "Avg" : 93.272727272727266,
-            "Min" : 90
-          },
-          {
-            "Min" : 83,
-            "date" : "2026-12-10 09:52:00 +0530",
-            "Max" : 91,
-            "source" : "Bluetooth Device",
-            "Avg" : 85.692307692307693,
-            "units" : "count\/min"
-          },
-          {
-            "source" : "Bluetooth Device",
-            "Min" : 89,
-            "Max" : 137,
-            "Avg" : 120.88888888888889,
-            "date" : "2026-12-10 09:53:00 +0530",
-            "units" : "count\/min"
-          },
-          {
-            "units" : "count\/min",
-            "source" : "Bluetooth Device",
-            "Max" : 137,
-            "date" : "2026-12-10 09:54:00 +0530",
-            "Min" : 115,
-            "Avg" : 125.54545454545455
-          },
-          {
-            "Min" : 101,
-            "source" : "Bluetooth Device",
-            "units" : "count\/min",
-            "Avg" : 107.61538461538461,
-            "Max" : 115,
-            "date" : "2026-12-10 09:55:00 +0530"
-          },
-          {
-            "Min" : 105,
-            "date" : "2026-12-10 09:56:00 +0530",
-            "Avg" : 111.36363636363636,
-            "Max" : 139,
-            "units" : "count\/min",
-            "source" : "Bluetooth Device"
-          },
-          {
-            "date" : "2026-12-10 09:57:00 +0530",
-            "units" : "count\/min",
-            "Min" : 118,
-            "Max" : 141,
-            "source" : "Bluetooth Device",
-            "Avg" : 129.63636363636363
-          },
-          {
-            "Avg" : 115.76923076923077,
-            "Min" : 103,
-            "Max" : 126,
-            "date" : "2026-12-10 09:58:00 +0530",
-            "source" : "Bluetooth Device",
-            "units" : "count\/min"
-          },
-          {
-            "Avg" : 102.41666666666667,
-            "units" : "count\/min",
-            "Max" : 115,
-            "date" : "2026-12-10 09:59:00 +0530",
-            "source" : "Bluetooth Device",
-            "Min" : 90
-          },
-          {
-            "Min" : 99,
-            "Max" : 115,
-            "Avg" : 107.18181818181819,
-            "date" : "2026-12-10 10:00:00 +0530",
-            "units" : "count\/min",
-            "source" : "Bluetooth Device"
-          },
-          {
-            "units" : "count\/min",
-            "Avg" : 127.75,
-            "source" : "Bluetooth Device",
-            "date" : "2026-12-10 10:01:00 +0530",
-            "Max" : 142,
-            "Min" : 118
-          },
-          {
-            "Max" : 137,
-            "units" : "count\/min",
-            "Min" : 125,
-            "source" : "Bluetooth Device",
-            "Avg" : 130.30769230769232,
-            "date" : "2026-12-10 10:02:00 +0530"
-          },
-          {
-            "date" : "2026-12-10 10:03:00 +0530",
-            "Min" : 110,
-            "Avg" : 120.81818181818181,
-            "Max" : 124,
-            "source" : "Bluetooth Device",
-            "units" : "count\/min"
-          },
-          {
-            "Max" : 133,
-            "date" : "2026-12-10 10:04:00 +0530",
-            "Avg" : 123.46153846153847,
-            "source" : "Bluetooth Device",
-            "units" : "count\/min",
-            "Min" : 112
-          },
-          {
-            "date" : "2026-12-10 10:05:00 +0530",
-            "Avg" : 109.55555555555556,
-            "Max" : 121,
-            "Min" : 105,
-            "source" : "Bluetooth Device",
-            "units" : "count\/min"
-          }
-        ],
-        "source" : {
-          "identifier" : "com.hevyapp.hevy",
-          "name" : "Hevy"
         }
       }
     ]
