@@ -2,23 +2,75 @@
   "data" : {
     "metrics" : [
       {
+        "name" : "active_energy",
+        "units" : "kJ",
+        "data" : [
+          {
+            "qty" : 5.549490310587271,
+            "date" : "2026-12-16 08:56:00 +0530",
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "qty" : 19.5754237853081,
+            "date" : "2026-12-16 08:57:00 +0530"
+          },
+          {
+            "date" : "2026-12-16 08:58:00 +0530",
+            "qty" : 19.701071476693638,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "date" : "2026-12-16 08:59:00 +0530",
+            "qty" : 20.561330941400882,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "date" : "2026-12-16 09:00:00 +0530",
+            "qty" : 19.535831157760253,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "qty" : 19.527582749032625,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-16 09:01:00 +0530"
+          },
+          {
+            "qty" : 6.6553895792172035,
+            "date" : "2026-12-16 09:02:00 +0530",
+            "source" : "Hardik’s iPhone"
+          }
+        ]
+      },
+      {
+        "name" : "flights_climbed",
+        "units" : "count",
+        "data" : [
+          {
+            "date" : "2026-12-16 08:52:00 +0530",
+            "qty" : 2,
+            "source" : "Hardik’s iPhone"
+          }
+        ]
+      },
+      {
         "name" : "headphone_audio_exposure",
         "units" : "dBASPL",
         "data" : [
           {
             "qty" : 61.963852072339876,
-            "date" : "2026-12-15 12:37:00 +0530",
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 12:37:00 +0530"
           },
           {
             "qty" : 60.228403621479238,
-            "date" : "2026-12-15 12:46:00 +0530",
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 12:46:00 +0530"
           },
           {
-            "date" : "2026-12-15 12:51:00 +0530",
+            "source" : "Hardik’s iPhone",
             "qty" : 62.986918936317608,
-            "source" : "Hardik’s iPhone"
+            "date" : "2026-12-15 12:51:00 +0530"
           },
           {
             "qty" : 67.842973736123312,
@@ -28,27 +80,557 @@
         ]
       },
       {
+        "name" : "heart_rate",
+        "units" : "count\/min",
+        "data" : [
+          {
+            "date" : "2026-12-16 08:56:48 +0530",
+            "source" : "Bluetooth Device",
+            "Avg" : 94,
+            "Max" : 94,
+            "Min" : 94
+          },
+          {
+            "Min" : 94,
+            "source" : "Bluetooth Device",
+            "date" : "2026-12-16 08:56:53 +0530",
+            "Max" : 94,
+            "Avg" : 94
+          },
+          {
+            "date" : "2026-12-16 08:56:56 +0530",
+            "source" : "Bluetooth Device",
+            "Min" : 91,
+            "Avg" : 91,
+            "Max" : 91
+          },
+          {
+            "source" : "Bluetooth Device",
+            "Max" : 93,
+            "Avg" : 93,
+            "date" : "2026-12-16 08:57:03 +0530",
+            "Min" : 93
+          },
+          {
+            "Max" : 93,
+            "Avg" : 93,
+            "source" : "Bluetooth Device",
+            "date" : "2026-12-16 08:57:08 +0530",
+            "Min" : 93
+          },
+          {
+            "Min" : 92,
+            "date" : "2026-12-16 08:57:09 +0530",
+            "Max" : 92,
+            "source" : "Bluetooth Device",
+            "Avg" : 92
+          },
+          {
+            "Max" : 94,
+            "Avg" : 94,
+            "Min" : 94,
+            "date" : "2026-12-16 08:57:16 +0530",
+            "source" : "Bluetooth Device"
+          },
+          {
+            "date" : "2026-12-16 08:57:21 +0530",
+            "Avg" : 91,
+            "Min" : 91,
+            "Max" : 91,
+            "source" : "Bluetooth Device"
+          },
+          {
+            "Avg" : 92,
+            "source" : "Bluetooth Device",
+            "date" : "2026-12-16 08:57:24 +0530",
+            "Max" : 92,
+            "Min" : 92
+          },
+          {
+            "Max" : 91,
+            "date" : "2026-12-16 08:57:29 +0530",
+            "Min" : 91,
+            "Avg" : 91,
+            "source" : "Bluetooth Device"
+          },
+          {
+            "source" : "Bluetooth Device",
+            "Min" : 89,
+            "Avg" : 89,
+            "Max" : 89,
+            "date" : "2026-12-16 08:57:34 +0530"
+          },
+          {
+            "source" : "Bluetooth Device",
+            "Max" : 78,
+            "Avg" : 78,
+            "Min" : 78,
+            "date" : "2026-12-16 08:57:43 +0530"
+          },
+          {
+            "date" : "2026-12-16 08:57:44 +0530",
+            "source" : "Bluetooth Device",
+            "Max" : 78,
+            "Min" : 78,
+            "Avg" : 78
+          },
+          {
+            "Max" : 82,
+            "Avg" : 82,
+            "source" : "Bluetooth Device",
+            "Min" : 82,
+            "date" : "2026-12-16 08:57:53 +0530"
+          },
+          {
+            "Avg" : 77,
+            "source" : "Bluetooth Device",
+            "date" : "2026-12-16 08:57:58 +0530",
+            "Max" : 77,
+            "Min" : 77
+          },
+          {
+            "Avg" : 77,
+            "Min" : 77,
+            "source" : "Bluetooth Device",
+            "date" : "2026-12-16 08:57:59 +0530",
+            "Max" : 77
+          },
+          {
+            "Max" : 78,
+            "Avg" : 78,
+            "date" : "2026-12-16 08:58:04 +0530",
+            "Min" : 78,
+            "source" : "Bluetooth Device"
+          },
+          {
+            "Min" : 90,
+            "source" : "Bluetooth Device",
+            "date" : "2026-12-16 08:58:11 +0530",
+            "Avg" : 90,
+            "Max" : 90
+          },
+          {
+            "Avg" : 90,
+            "source" : "Bluetooth Device",
+            "date" : "2026-12-16 08:58:18 +0530",
+            "Min" : 90,
+            "Max" : 90
+          },
+          {
+            "Min" : 91,
+            "Avg" : 91,
+            "Max" : 91,
+            "source" : "Bluetooth Device",
+            "date" : "2026-12-16 08:58:23 +0530"
+          },
+          {
+            "source" : "Bluetooth Device",
+            "date" : "2026-12-16 08:58:24 +0530",
+            "Max" : 90,
+            "Min" : 90,
+            "Avg" : 90
+          },
+          {
+            "Min" : 85,
+            "source" : "Bluetooth Device",
+            "Max" : 85,
+            "Avg" : 85,
+            "date" : "2026-12-16 08:58:33 +0530"
+          },
+          {
+            "Max" : 87,
+            "source" : "Bluetooth Device",
+            "Avg" : 87,
+            "Min" : 87,
+            "date" : "2026-12-16 08:58:38 +0530"
+          },
+          {
+            "date" : "2026-12-16 08:58:39 +0530",
+            "Max" : 87,
+            "Min" : 87,
+            "Avg" : 87,
+            "source" : "Bluetooth Device"
+          },
+          {
+            "date" : "2026-12-16 08:58:44 +0530",
+            "Min" : 87,
+            "Avg" : 87,
+            "Max" : 87,
+            "source" : "Bluetooth Device"
+          },
+          {
+            "Max" : 91,
+            "source" : "Bluetooth Device",
+            "Avg" : 91,
+            "date" : "2026-12-16 08:58:49 +0530",
+            "Min" : 91
+          },
+          {
+            "Min" : 83,
+            "Avg" : 83,
+            "date" : "2026-12-16 08:58:56 +0530",
+            "Max" : 83,
+            "source" : "Bluetooth Device"
+          },
+          {
+            "Max" : 89,
+            "Avg" : 89,
+            "date" : "2026-12-16 08:59:01 +0530",
+            "source" : "Bluetooth Device",
+            "Min" : 89
+          },
+          {
+            "Max" : 95,
+            "date" : "2026-12-16 08:59:06 +0530",
+            "source" : "Bluetooth Device",
+            "Min" : 95,
+            "Avg" : 95
+          },
+          {
+            "source" : "Bluetooth Device",
+            "Max" : 96,
+            "Min" : 96,
+            "date" : "2026-12-16 08:59:09 +0530",
+            "Avg" : 96
+          },
+          {
+            "Max" : 103,
+            "source" : "Bluetooth Device",
+            "Avg" : 103,
+            "Min" : 103,
+            "date" : "2026-12-16 08:59:18 +0530"
+          },
+          {
+            "date" : "2026-12-16 08:59:23 +0530",
+            "source" : "Bluetooth Device",
+            "Avg" : 113,
+            "Min" : 113,
+            "Max" : 113
+          },
+          {
+            "Min" : 114,
+            "Avg" : 114,
+            "date" : "2026-12-16 08:59:24 +0530",
+            "source" : "Bluetooth Device",
+            "Max" : 114
+          },
+          {
+            "Avg" : 110,
+            "Min" : 110,
+            "source" : "Bluetooth Device",
+            "Max" : 110,
+            "date" : "2026-12-16 08:59:33 +0530"
+          },
+          {
+            "date" : "2026-12-16 08:59:34 +0530",
+            "source" : "Bluetooth Device",
+            "Avg" : 110,
+            "Min" : 110,
+            "Max" : 110
+          },
+          {
+            "Max" : 96,
+            "date" : "2026-12-16 08:59:43 +0530",
+            "source" : "Bluetooth Device",
+            "Min" : 96,
+            "Avg" : 96
+          },
+          {
+            "Min" : 96,
+            "Max" : 96,
+            "source" : "Bluetooth Device",
+            "date" : "2026-12-16 08:59:44 +0530",
+            "Avg" : 96
+          },
+          {
+            "date" : "2026-12-16 08:59:51 +0530",
+            "Max" : 88,
+            "Min" : 88,
+            "Avg" : 88,
+            "source" : "Bluetooth Device"
+          },
+          {
+            "Avg" : 85,
+            "date" : "2026-12-16 08:59:58 +0530",
+            "source" : "Bluetooth Device",
+            "Max" : 85,
+            "Min" : 85
+          },
+          {
+            "date" : "2026-12-16 09:00:01 +0530",
+            "source" : "Bluetooth Device",
+            "Max" : 84,
+            "Min" : 84,
+            "Avg" : 84
+          },
+          {
+            "date" : "2026-12-16 09:00:04 +0530",
+            "source" : "Bluetooth Device",
+            "Avg" : 83,
+            "Max" : 83,
+            "Min" : 83
+          },
+          {
+            "Max" : 81,
+            "source" : "Bluetooth Device",
+            "date" : "2026-12-16 09:00:09 +0530",
+            "Min" : 81,
+            "Avg" : 81
+          },
+          {
+            "Min" : 81,
+            "Max" : 81,
+            "Avg" : 81,
+            "source" : "Bluetooth Device",
+            "date" : "2026-12-16 09:00:18 +0530"
+          },
+          {
+            "source" : "Bluetooth Device",
+            "Min" : 81,
+            "Max" : 81,
+            "date" : "2026-12-16 09:00:19 +0530",
+            "Avg" : 81
+          },
+          {
+            "source" : "Bluetooth Device",
+            "Max" : 79,
+            "Min" : 79,
+            "date" : "2026-12-16 09:00:24 +0530",
+            "Avg" : 79
+          },
+          {
+            "source" : "Bluetooth Device",
+            "Avg" : 87,
+            "date" : "2026-12-16 09:00:33 +0530",
+            "Min" : 87,
+            "Max" : 87
+          },
+          {
+            "source" : "Bluetooth Device",
+            "date" : "2026-12-16 09:00:38 +0530",
+            "Max" : 83,
+            "Min" : 83,
+            "Avg" : 83
+          },
+          {
+            "Max" : 83,
+            "source" : "Bluetooth Device",
+            "Avg" : 83,
+            "Min" : 83,
+            "date" : "2026-12-16 09:00:39 +0530"
+          },
+          {
+            "source" : "Bluetooth Device",
+            "Min" : 81,
+            "Avg" : 81,
+            "date" : "2026-12-16 09:00:44 +0530",
+            "Max" : 81
+          },
+          {
+            "Min" : 80,
+            "date" : "2026-12-16 09:00:49 +0530",
+            "Avg" : 80,
+            "source" : "Bluetooth Device",
+            "Max" : 80
+          },
+          {
+            "Min" : 81,
+            "Max" : 81,
+            "Avg" : 81,
+            "source" : "Bluetooth Device",
+            "date" : "2026-12-16 09:00:54 +0530"
+          },
+          {
+            "Avg" : 91,
+            "date" : "2026-12-16 09:01:03 +0530",
+            "source" : "Bluetooth Device",
+            "Max" : 91,
+            "Min" : 91
+          },
+          {
+            "date" : "2026-12-16 09:01:06 +0530",
+            "Max" : 89,
+            "Avg" : 89,
+            "Min" : 89,
+            "source" : "Bluetooth Device"
+          },
+          {
+            "source" : "Bluetooth Device",
+            "Max" : 83,
+            "date" : "2026-12-16 09:01:13 +0530",
+            "Avg" : 83,
+            "Min" : 83
+          },
+          {
+            "Min" : 82,
+            "Avg" : 82,
+            "date" : "2026-12-16 09:01:14 +0530",
+            "source" : "Bluetooth Device",
+            "Max" : 82
+          },
+          {
+            "source" : "Bluetooth Device",
+            "Max" : 80,
+            "date" : "2026-12-16 09:01:19 +0530",
+            "Avg" : 80,
+            "Min" : 80
+          },
+          {
+            "Max" : 79,
+            "Min" : 79,
+            "date" : "2026-12-16 09:01:28 +0530",
+            "source" : "Bluetooth Device",
+            "Avg" : 79
+          },
+          {
+            "date" : "2026-12-16 09:01:29 +0530",
+            "Avg" : 79,
+            "source" : "Bluetooth Device",
+            "Max" : 79,
+            "Min" : 79
+          },
+          {
+            "source" : "Bluetooth Device",
+            "Min" : 79,
+            "Avg" : 79,
+            "Max" : 79,
+            "date" : "2026-12-16 09:01:34 +0530"
+          },
+          {
+            "Min" : 80,
+            "date" : "2026-12-16 09:01:39 +0530",
+            "Avg" : 80,
+            "Max" : 80,
+            "source" : "Bluetooth Device"
+          },
+          {
+            "Max" : 87,
+            "source" : "Bluetooth Device",
+            "Min" : 87,
+            "Avg" : 87,
+            "date" : "2026-12-16 09:01:44 +0530"
+          },
+          {
+            "Min" : 81,
+            "date" : "2026-12-16 09:01:50 +0530",
+            "source" : "Bluetooth Device",
+            "Max" : 81,
+            "Avg" : 81
+          },
+          {
+            "Avg" : 81,
+            "date" : "2026-12-16 09:01:51 +0530",
+            "source" : "Bluetooth Device",
+            "Min" : 81,
+            "Max" : 81
+          },
+          {
+            "date" : "2026-12-16 09:01:56 +0530",
+            "Min" : 80,
+            "Max" : 80,
+            "Avg" : 80,
+            "source" : "Bluetooth Device"
+          },
+          {
+            "Max" : 83,
+            "Min" : 83,
+            "source" : "Bluetooth Device",
+            "Avg" : 83,
+            "date" : "2026-12-16 09:02:05 +0530"
+          },
+          {
+            "date" : "2026-12-16 09:02:08 +0530",
+            "Max" : 83,
+            "source" : "Bluetooth Device",
+            "Min" : 83,
+            "Avg" : 83
+          },
+          {
+            "Max" : 83,
+            "date" : "2026-12-16 09:02:13 +0530",
+            "Min" : 83,
+            "Avg" : 83,
+            "source" : "Bluetooth Device"
+          },
+          {
+            "date" : "2026-12-16 09:02:16 +0530",
+            "source" : "Bluetooth Device",
+            "Avg" : 83,
+            "Min" : 83,
+            "Max" : 83
+          },
+          {
+            "Min" : 84,
+            "source" : "Bluetooth Device",
+            "date" : "2026-12-16 09:02:21 +0530",
+            "Max" : 84,
+            "Avg" : 84
+          }
+        ]
+      },
+      {
+        "name" : "basal_energy_burned",
+        "units" : "kJ",
+        "data" : [
+          {
+            "qty" : 3.9256449570910834,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-16 08:56:00 +0530"
+          },
+          {
+            "qty" : 5.1579657645127028,
+            "date" : "2026-12-16 08:57:00 +0530",
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "qty" : 5.1672066136783732,
+            "date" : "2026-12-16 08:58:00 +0530",
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "qty" : 5.1157205905543535,
+            "date" : "2026-12-16 08:59:00 +0530",
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "date" : "2026-12-16 09:00:00 +0530",
+            "qty" : 5.1664686400065021,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "qty" : 5.1999724909483893,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-16 09:01:00 +0530"
+          },
+          {
+            "qty" : 2.2160449432086016,
+            "date" : "2026-12-16 09:02:00 +0530",
+            "source" : "Hardik’s iPhone"
+          }
+        ]
+      },
+      {
         "name" : "step_count",
         "units" : "count",
         "data" : [
           {
             "date" : "2026-12-15 00:01:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 33.467144349423094
-          },
-          {
-            "date" : "2026-12-15 00:02:00 +0530",
-            "qty" : 49.188328100752123,
+            "qty" : 33.467144349423094,
             "source" : "Hardik’s iPhone"
           },
           {
             "qty" : 49.188328100752123,
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 00:03:00 +0530"
+            "date" : "2026-12-15 00:02:00 +0530"
           },
           {
+            "date" : "2026-12-15 00:03:00 +0530",
             "source" : "Hardik’s iPhone",
+            "qty" : 49.188328100752123
+          },
+          {
             "date" : "2026-12-15 00:04:00 +0530",
+            "source" : "Hardik’s iPhone",
             "qty" : 21.156199449072666
           },
           {
@@ -57,144 +639,144 @@
             "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 0.17738798639959577,
             "source" : "Hardik’s iPhone",
+            "qty" : 0.17738798639959577,
             "date" : "2026-12-15 09:58:00 +0530"
           },
           {
             "qty" : 12.001044272193621,
-            "date" : "2026-12-15 09:59:00 +0530",
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 09:59:00 +0530"
           },
           {
             "date" : "2026-12-15 10:00:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 12.001044272193621
-          },
-          {
-            "date" : "2026-12-15 10:01:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 12.001044272193623
-          },
-          {
-            "date" : "2026-12-15 10:02:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 12.001044272193619
-          },
-          {
-            "date" : "2026-12-15 10:03:00 +0530",
             "qty" : 12.001044272193621,
             "source" : "Hardik’s iPhone"
           },
           {
-            "date" : "2026-12-15 10:04:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 12.001044272193619
-          },
-          {
-            "source" : "Hardik’s iPhone",
-            "qty" : 12.001044272193619,
-            "date" : "2026-12-15 10:05:00 +0530"
-          },
-          {
-            "date" : "2026-12-15 10:06:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 12.001044272193619
-          },
-          {
+            "date" : "2026-12-15 10:01:00 +0530",
             "qty" : 12.001044272193623,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "qty" : 12.001044272193619,
+            "date" : "2026-12-15 10:02:00 +0530",
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "date" : "2026-12-15 10:03:00 +0530",
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 10:07:00 +0530"
+            "qty" : 12.001044272193621
+          },
+          {
+            "date" : "2026-12-15 10:04:00 +0530",
+            "qty" : 12.001044272193619,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "qty" : 12.001044272193619,
+            "date" : "2026-12-15 10:05:00 +0530",
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "qty" : 12.001044272193619,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 10:06:00 +0530"
           },
           {
             "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 10:07:00 +0530",
+            "qty" : 12.001044272193623
+          },
+          {
             "qty" : 8.0871822521733279,
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 10:08:00 +0530"
           },
           {
+            "date" : "2026-12-15 10:09:00 +0530",
             "qty" : 26.039789847254184,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 10:09:00 +0530"
+            "source" : "Hardik’s iPhone"
           },
           {
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 10:10:00 +0530",
-            "qty" : 26.03978984725418,
-            "source" : "Hardik’s iPhone"
-          },
-          {
-            "qty" : 26.03978984725418,
-            "date" : "2026-12-15 10:11:00 +0530",
-            "source" : "Hardik’s iPhone"
-          },
-          {
-            "date" : "2026-12-15 10:12:00 +0530",
-            "qty" : 26.03978984725418,
-            "source" : "Hardik’s iPhone"
+            "qty" : 26.03978984725418
           },
           {
             "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 10:11:00 +0530",
+            "qty" : 26.03978984725418
+          },
+          {
+            "qty" : 26.03978984725418,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 10:12:00 +0530"
+          },
+          {
             "date" : "2026-12-15 10:13:00 +0530",
+            "source" : "Hardik’s iPhone",
             "qty" : 26.039789847254177
           },
           {
-            "qty" : 10.527082075413581,
             "date" : "2026-12-15 10:14:00 +0530",
+            "qty" : 10.527082075413581,
             "source" : "Hardik’s iPhone"
           },
           {
-            "source" : "Hardik’s iPhone",
+            "qty" : 3.5645462156340533,
             "date" : "2026-12-15 10:15:00 +0530",
-            "qty" : 3.5645462156340533
+            "source" : "Hardik’s iPhone"
           },
           {
             "date" : "2026-12-15 10:16:00 +0530",
-            "qty" : 15.326246973719616,
+            "source" : "Hardik’s iPhone",
+            "qty" : 15.326246973719616
+          },
+          {
+            "date" : "2026-12-15 10:17:00 +0530",
+            "qty" : 15.326246973719615,
             "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 15.326246973719615,
+            "qty" : 15.326246973719613,
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 10:17:00 +0530"
+            "date" : "2026-12-15 10:18:00 +0530"
           },
           {
-            "date" : "2026-12-15 10:18:00 +0530",
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 10:19:00 +0530",
+            "qty" : 15.326246973719613
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 10:20:00 +0530",
+            "qty" : 15.326246973719611
+          },
+          {
+            "date" : "2026-12-15 10:21:00 +0530",
+            "qty" : 15.326246973719613,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "date" : "2026-12-15 10:22:00 +0530",
             "source" : "Hardik’s iPhone",
             "qty" : 15.326246973719613
           },
           {
-            "date" : "2026-12-15 10:19:00 +0530",
-            "qty" : 15.326246973719613,
-            "source" : "Hardik’s iPhone"
-          },
-          {
-            "date" : "2026-12-15 10:20:00 +0530",
-            "qty" : 15.326246973719611,
-            "source" : "Hardik’s iPhone"
-          },
-          {
-            "qty" : 15.326246973719613,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 10:21:00 +0530"
-          },
-          {
-            "date" : "2026-12-15 10:22:00 +0530",
-            "qty" : 15.326246973719613,
-            "source" : "Hardik’s iPhone"
-          },
-          {
+            "qty" : 0.15172496832864368,
             "date" : "2026-12-15 10:23:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 0.15172496832864368
-          },
-          {
-            "date" : "2026-12-15 10:24:00 +0530",
-            "qty" : 2.2546844036190326,
             "source" : "Hardik’s iPhone"
           },
           {
             "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 10:24:00 +0530",
+            "qty" : 2.2546844036190326
+          },
+          {
+            "date" : "2026-12-15 10:25:00 +0530",
             "qty" : 30.846974618923802,
-            "date" : "2026-12-15 10:25:00 +0530"
+            "source" : "Hardik’s iPhone"
           },
           {
             "qty" : 30.846974618923806,
@@ -202,14 +784,14 @@
             "date" : "2026-12-15 10:26:00 +0530"
           },
           {
-            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 10:27:00 +0530",
             "qty" : 30.051366358533354,
-            "date" : "2026-12-15 10:27:00 +0530"
+            "source" : "Hardik’s iPhone"
           },
           {
             "date" : "2026-12-15 11:23:00 +0530",
-            "qty" : 17.317676562081267,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "qty" : 17.317676562081267
           },
           {
             "date" : "2026-12-15 11:24:00 +0530",
@@ -217,29 +799,29 @@
             "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 17.915904147373286,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 11:25:00 +0530"
-          },
-          {
-            "date" : "2026-12-15 11:26:00 +0530",
+            "date" : "2026-12-15 11:25:00 +0530",
             "qty" : 17.915904147373286,
             "source" : "Hardik’s iPhone"
           },
           {
-            "date" : "2026-12-15 11:27:00 +0530",
+            "qty" : 17.915904147373286,
             "source" : "Hardik’s iPhone",
-            "qty" : 17.91590414737329
+            "date" : "2026-12-15 11:26:00 +0530"
           },
           {
             "qty" : 17.91590414737329,
-            "date" : "2026-12-15 11:28:00 +0530",
+            "date" : "2026-12-15 11:27:00 +0530",
             "source" : "Hardik’s iPhone"
           },
           {
-            "date" : "2026-12-15 11:29:00 +0530",
+            "qty" : 17.91590414737329,
             "source" : "Hardik’s iPhone",
-            "qty" : 17.91590414737329
+            "date" : "2026-12-15 11:28:00 +0530"
+          },
+          {
+            "qty" : 17.91590414737329,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 11:29:00 +0530"
           },
           {
             "source" : "Hardik’s iPhone",
@@ -247,19 +829,19 @@
             "date" : "2026-12-15 11:30:00 +0530"
           },
           {
-            "qty" : 2.4063611502820685,
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 12:03:00 +0530"
+            "date" : "2026-12-15 12:03:00 +0530",
+            "qty" : 2.4063611502820685
           },
           {
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 12:04:00 +0530",
-            "source" : "Hardik’s iPhone",
             "qty" : 37.24657170399793
           },
           {
-            "source" : "Hardik’s iPhone",
+            "qty" : 37.24657170399793,
             "date" : "2026-12-15 12:05:00 +0530",
-            "qty" : 37.24657170399793
+            "source" : "Hardik’s iPhone"
           },
           {
             "date" : "2026-12-15 12:06:00 +0530",
@@ -267,24 +849,24 @@
             "source" : "Hardik’s iPhone"
           },
           {
-            "date" : "2026-12-15 12:07:00 +0530",
+            "qty" : 37.246571703997937,
             "source" : "Hardik’s iPhone",
-            "qty" : 37.246571703997937
+            "date" : "2026-12-15 12:07:00 +0530"
           },
           {
-            "date" : "2026-12-15 12:08:00 +0530",
+            "source" : "Hardik’s iPhone",
+            "qty" : 37.24657170399793,
+            "date" : "2026-12-15 12:08:00 +0530"
+          },
+          {
+            "date" : "2026-12-15 12:09:00 +0530",
             "qty" : 37.24657170399793,
             "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 37.24657170399793,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 12:09:00 +0530"
-          },
-          {
-            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 12:10:00 +0530",
-            "qty" : 37.24657170399793
+            "qty" : 37.24657170399793,
+            "source" : "Hardik’s iPhone"
           },
           {
             "qty" : 37.246571703997937,
@@ -292,19 +874,19 @@
             "date" : "2026-12-15 12:11:00 +0530"
           },
           {
-            "qty" : 7.6210652177345182,
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 12:12:00 +0530"
+            "date" : "2026-12-15 12:12:00 +0530",
+            "qty" : 7.6210652177345182
           },
           {
             "qty" : 5.4824418864633273,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 12:14:00 +0530"
+            "date" : "2026-12-15 12:14:00 +0530",
+            "source" : "Hardik’s iPhone"
           },
           {
-            "date" : "2026-12-15 12:15:00 +0530",
             "source" : "Hardik’s iPhone",
-            "qty" : 10.199082311754887
+            "qty" : 10.199082311754887,
+            "date" : "2026-12-15 12:15:00 +0530"
           },
           {
             "date" : "2026-12-15 12:16:00 +0530",
@@ -312,44 +894,44 @@
             "source" : "Hardik’s iPhone"
           },
           {
+            "qty" : 10.199082311754887,
             "date" : "2026-12-15 12:17:00 +0530",
-            "qty" : 10.199082311754887,
             "source" : "Hardik’s iPhone"
           },
           {
-            "source" : "Hardik’s iPhone",
             "qty" : 10.199082311754886,
-            "date" : "2026-12-15 12:18:00 +0530"
-          },
-          {
-            "qty" : 10.199082311754887,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 12:19:00 +0530"
-          },
-          {
-            "qty" : 10.199082311754887,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 12:20:00 +0530"
-          },
-          {
-            "qty" : 10.199082311754887,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 12:21:00 +0530"
-          },
-          {
-            "qty" : 10.199082311754889,
-            "date" : "2026-12-15 12:22:00 +0530",
+            "date" : "2026-12-15 12:18:00 +0530",
             "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 5.9248996194975625,
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 12:23:00 +0530"
+            "date" : "2026-12-15 12:19:00 +0530",
+            "qty" : 10.199082311754887
           },
           {
-            "qty" : 1.8915315520539193,
+            "date" : "2026-12-15 12:20:00 +0530",
+            "qty" : 10.199082311754887,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "date" : "2026-12-15 12:21:00 +0530",
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 12:24:00 +0530"
+            "qty" : 10.199082311754887
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "qty" : 10.199082311754889,
+            "date" : "2026-12-15 12:22:00 +0530"
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 12:23:00 +0530",
+            "qty" : 5.9248996194975625
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 12:24:00 +0530",
+            "qty" : 1.8915315520539193
           },
           {
             "source" : "Hardik’s iPhone",
@@ -358,28 +940,28 @@
           },
           {
             "qty" : 34.028910184754238,
-            "date" : "2026-12-15 12:26:00 +0530",
-            "source" : "Hardik’s iPhone"
-          },
-          {
-            "date" : "2026-12-15 12:27:00 +0530",
-            "qty" : 17.050648078437604,
-            "source" : "Hardik’s iPhone"
-          },
-          {
-            "qty" : 22.932308410119351,
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 13:12:00 +0530"
+            "date" : "2026-12-15 12:26:00 +0530"
+          },
+          {
+            "qty" : 17.050648078437604,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 12:27:00 +0530"
+          },
+          {
+            "date" : "2026-12-15 13:12:00 +0530",
+            "qty" : 22.932308410119351,
+            "source" : "Hardik’s iPhone"
           },
           {
             "date" : "2026-12-15 13:13:00 +0530",
-            "qty" : 27.271017268506874,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "qty" : 27.271017268506874
           },
           {
-            "date" : "2026-12-15 13:14:00 +0530",
             "qty" : 27.271017268506878,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 13:14:00 +0530"
           },
           {
             "date" : "2026-12-15 13:15:00 +0530",
@@ -387,28 +969,28 @@
             "source" : "Hardik’s iPhone"
           },
           {
-            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 13:16:00 +0530",
             "qty" : 27.271017268506874,
-            "date" : "2026-12-15 13:16:00 +0530"
+            "source" : "Hardik’s iPhone"
           },
           {
+            "qty" : 27.271017268506871,
             "date" : "2026-12-15 13:17:00 +0530",
-            "qty" : 27.271017268506871,
             "source" : "Hardik’s iPhone"
           },
           {
-            "date" : "2026-12-15 13:18:00 +0530",
+            "source" : "Hardik’s iPhone",
             "qty" : 27.271017268506874,
-            "source" : "Hardik’s iPhone"
+            "date" : "2026-12-15 13:18:00 +0530"
           },
           {
-            "qty" : 27.271017268506871,
+            "date" : "2026-12-15 13:19:00 +0530",
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 13:19:00 +0530"
+            "qty" : 27.271017268506871
           },
           {
-            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 13:20:00 +0530",
+            "source" : "Hardik’s iPhone",
             "qty" : 1.1705707103325018
           },
           {
@@ -422,23 +1004,23 @@
             "date" : "2026-12-15 13:31:00 +0530"
           },
           {
-            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 13:32:00 +0530",
-            "qty" : 44.983574113456626
-          },
-          {
-            "qty" : 44.983574113456633,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 13:33:00 +0530"
-          },
-          {
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 13:34:00 +0530",
-            "qty" : 44.983574113456626
-          },
-          {
             "qty" : 44.983574113456626,
+            "source" : "Hardik’s iPhone"
+          },
+          {
             "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 13:33:00 +0530",
+            "qty" : 44.983574113456633
+          },
+          {
+            "date" : "2026-12-15 13:34:00 +0530",
+            "qty" : 44.983574113456626,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "qty" : 44.983574113456626,
             "date" : "2026-12-15 13:35:00 +0530"
           },
           {
@@ -447,74 +1029,74 @@
             "qty" : 44.983574113456619
           },
           {
-            "source" : "Hardik’s iPhone",
             "qty" : 44.983574113456619,
-            "date" : "2026-12-15 13:37:00 +0530"
+            "date" : "2026-12-15 13:37:00 +0530",
+            "source" : "Hardik’s iPhone"
           },
           {
             "date" : "2026-12-15 13:38:00 +0530",
-            "qty" : 44.983574113456619,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "qty" : 44.983574113456619
           },
           {
-            "date" : "2026-12-15 13:39:00 +0530",
             "qty" : 44.983574113456619,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 13:39:00 +0530"
           },
           {
-            "qty" : 33.850386711903163,
             "date" : "2026-12-15 13:40:00 +0530",
+            "qty" : 33.850386711903163,
             "source" : "Hardik’s iPhone"
           },
           {
             "qty" : 24,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 13:57:00 +0530"
+            "date" : "2026-12-15 13:57:00 +0530",
+            "source" : "Hardik’s iPhone"
           },
           {
             "qty" : 1.1497659646799101,
-            "date" : "2026-12-15 14:12:00 +0530",
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 14:12:00 +0530"
+          },
+          {
+            "qty" : 1.9033275532676215,
+            "date" : "2026-12-15 14:13:00 +0530",
             "source" : "Hardik’s iPhone"
           },
           {
-            "date" : "2026-12-15 14:13:00 +0530",
-            "qty" : 1.9033275532676215,
+            "date" : "2026-12-15 14:14:00 +0530",
+            "qty" : 1.9033275532676213,
             "source" : "Hardik’s iPhone"
           },
           {
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 14:14:00 +0530",
-            "qty" : 1.9033275532676213
-          },
-          {
             "qty" : 1.9033275532676215,
-            "date" : "2026-12-15 14:15:00 +0530",
-            "source" : "Hardik’s iPhone"
+            "date" : "2026-12-15 14:15:00 +0530"
           },
           {
             "date" : "2026-12-15 14:16:00 +0530",
-            "qty" : 1.9033275532676215,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "qty" : 1.9033275532676215
           },
           {
             "qty" : 1.9033275532676215,
-            "date" : "2026-12-15 14:17:00 +0530",
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 14:17:00 +0530"
           },
           {
             "date" : "2026-12-15 14:18:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 1.9033275532676219
-          },
-          {
-            "date" : "2026-12-15 14:19:00 +0530",
-            "qty" : 1.9033275532676217,
+            "qty" : 1.9033275532676219,
             "source" : "Hardik’s iPhone"
           },
           {
-            "source" : "Hardik’s iPhone",
             "qty" : 1.9033275532676217,
-            "date" : "2026-12-15 14:20:00 +0530"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 14:19:00 +0530"
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 14:20:00 +0530",
+            "qty" : 1.9033275532676217
           },
           {
             "date" : "2026-12-15 14:21:00 +0530",
@@ -522,34 +1104,34 @@
             "source" : "Hardik’s iPhone"
           },
           {
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 14:28:00 +0530",
-            "qty" : 17,
-            "source" : "Hardik’s iPhone"
+            "qty" : 17
           },
           {
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 15:31:00 +0530",
-            "qty" : 2.2367775884123615,
-            "source" : "Hardik’s iPhone"
-          },
-          {
-            "date" : "2026-12-15 15:32:00 +0530",
-            "qty" : 8.4358459107312083,
-            "source" : "Hardik’s iPhone"
+            "qty" : 2.2367775884123615
           },
           {
             "qty" : 8.4358459107312083,
             "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 15:32:00 +0530"
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "qty" : 8.4358459107312083,
             "date" : "2026-12-15 15:33:00 +0530"
           },
           {
+            "date" : "2026-12-15 15:34:00 +0530",
             "qty" : 8.4358459107312083,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 15:34:00 +0530"
+            "source" : "Hardik’s iPhone"
           },
           {
-            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 15:35:00 +0530",
             "qty" : 8.4358459107312083,
-            "date" : "2026-12-15 15:35:00 +0530"
+            "source" : "Hardik’s iPhone"
           },
           {
             "date" : "2026-12-15 15:36:00 +0530",
@@ -558,33 +1140,33 @@
           },
           {
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 15:37:00 +0530",
-            "qty" : 8.4358459107312065
+            "qty" : 8.4358459107312065,
+            "date" : "2026-12-15 15:37:00 +0530"
           },
           {
-            "source" : "Hardik’s iPhone",
+            "qty" : 8.4358459107312083,
             "date" : "2026-12-15 15:38:00 +0530",
-            "qty" : 8.4358459107312083
+            "source" : "Hardik’s iPhone"
           },
           {
-            "date" : "2026-12-15 15:39:00 +0530",
             "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 15:39:00 +0530",
             "qty" : 8.4358459107312083
           },
           {
-            "qty" : 8.2764551257379697,
             "date" : "2026-12-15 15:40:00 +0530",
+            "qty" : 8.2764551257379697,
             "source" : "Hardik’s iPhone"
           },
           {
             "qty" : 9,
-            "date" : "2026-12-15 15:42:00 +0530",
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 15:42:00 +0530"
           },
           {
             "date" : "2026-12-15 16:22:00 +0530",
-            "qty" : 9.711368686961741,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "qty" : 9.711368686961741
           },
           {
             "qty" : 17.096454933210914,
@@ -592,38 +1174,38 @@
             "date" : "2026-12-15 16:23:00 +0530"
           },
           {
-            "qty" : 17.096454933210918,
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 16:24:00 +0530"
+            "date" : "2026-12-15 16:24:00 +0530",
+            "qty" : 17.096454933210918
           },
           {
+            "date" : "2026-12-15 16:25:00 +0530",
             "qty" : 17.096454933210914,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 16:25:00 +0530"
+            "source" : "Hardik’s iPhone"
           },
           {
-            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 16:26:00 +0530",
             "qty" : 17.096454933210914,
-            "date" : "2026-12-15 16:26:00 +0530"
+            "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 17.096454933210918,
             "date" : "2026-12-15 16:27:00 +0530",
+            "qty" : 17.096454933210918,
             "source" : "Hardik’s iPhone"
           },
           {
             "date" : "2026-12-15 16:28:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 17.096454933210918
-          },
-          {
-            "qty" : 17.096454933210914,
-            "date" : "2026-12-15 16:29:00 +0530",
+            "qty" : 17.096454933210918,
             "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 17.096454933210918,
+            "source" : "Hardik’s iPhone",
+            "qty" : 17.096454933210914,
+            "date" : "2026-12-15 16:29:00 +0530"
+          },
+          {
             "date" : "2026-12-15 16:30:00 +0530",
+            "qty" : 17.096454933210918,
             "source" : "Hardik’s iPhone"
           },
           {
@@ -633,28 +1215,28 @@
           },
           {
             "date" : "2026-12-15 16:32:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 35.726608006347455
-          },
-          {
-            "qty" : 44.372004926898619,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 16:33:00 +0530"
-          },
-          {
-            "qty" : 44.372004926898619,
-            "date" : "2026-12-15 16:34:00 +0530",
+            "qty" : 35.726608006347455,
             "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 44.372004926898612,
+            "date" : "2026-12-15 16:33:00 +0530",
             "source" : "Hardik’s iPhone",
+            "qty" : 44.372004926898619
+          },
+          {
+            "date" : "2026-12-15 16:34:00 +0530",
+            "qty" : 44.372004926898619,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "qty" : 44.372004926898612,
             "date" : "2026-12-15 16:35:00 +0530"
           },
           {
-            "qty" : 44.372004926898612,
+            "date" : "2026-12-15 16:36:00 +0530",
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 16:36:00 +0530"
+            "qty" : 44.372004926898612
           },
           {
             "date" : "2026-12-15 16:37:00 +0530",
@@ -662,99 +1244,99 @@
             "source" : "Hardik’s iPhone"
           },
           {
-            "date" : "2026-12-15 16:38:00 +0530",
             "qty" : 44.372004926898612,
+            "date" : "2026-12-15 16:38:00 +0530",
             "source" : "Hardik’s iPhone"
           },
           {
-            "date" : "2026-12-15 16:39:00 +0530",
             "source" : "Hardik’s iPhone",
-            "qty" : 44.372004926898612
+            "qty" : 44.372004926898612,
+            "date" : "2026-12-15 16:39:00 +0530"
           },
           {
-            "qty" : 28.38806411281023,
             "source" : "Hardik’s iPhone",
+            "qty" : 28.38806411281023,
             "date" : "2026-12-15 16:40:00 +0530"
           },
           {
-            "qty" : 39.039013741340064,
-            "date" : "2026-12-15 16:41:00 +0530",
-            "source" : "Hardik’s iPhone"
-          },
-          {
-            "date" : "2026-12-15 16:42:00 +0530",
             "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 16:41:00 +0530",
             "qty" : 39.039013741340064
           },
           {
-            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 16:42:00 +0530",
             "qty" : 39.039013741340064,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "qty" : 39.039013741340064,
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 16:43:00 +0530"
           },
           {
-            "date" : "2026-12-15 16:44:00 +0530",
             "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 16:44:00 +0530",
             "qty" : 39.039013741340064
           },
           {
             "date" : "2026-12-15 16:45:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 15.545775341331748
+            "qty" : 15.545775341331748,
+            "source" : "Hardik’s iPhone"
           },
           {
-            "source" : "Hardik’s iPhone",
+            "qty" : 13.494919730807847,
             "date" : "2026-12-15 16:51:00 +0530",
-            "qty" : 13.494919730807847
+            "source" : "Hardik’s iPhone"
           },
           {
             "date" : "2026-12-15 16:52:00 +0530",
-            "qty" : 45.642288227393855,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "qty" : 45.642288227393855
           },
           {
+            "qty" : 45.642288227393855,
             "date" : "2026-12-15 16:53:00 +0530",
-            "qty" : 45.642288227393855,
             "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 45.642288227393855,
             "date" : "2026-12-15 16:54:00 +0530",
+            "qty" : 45.642288227393855,
             "source" : "Hardik’s iPhone"
           },
           {
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 16:55:00 +0530",
-            "qty" : 45.642288227393848
+            "qty" : 45.642288227393848,
+            "date" : "2026-12-15 16:55:00 +0530"
           },
           {
-            "qty" : 45.642288227393848,
             "date" : "2026-12-15 16:56:00 +0530",
+            "qty" : 45.642288227393848,
             "source" : "Hardik’s iPhone"
           },
           {
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 16:57:00 +0530",
+            "qty" : 45.642288227393841
+          },
+          {
+            "qty" : 45.642288227393848,
+            "date" : "2026-12-15 16:58:00 +0530",
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "qty" : 45.642288227393848,
+            "date" : "2026-12-15 16:59:00 +0530",
+            "source" : "Hardik’s iPhone"
+          },
+          {
             "qty" : 45.642288227393841,
+            "date" : "2026-12-15 17:00:00 +0530",
             "source" : "Hardik’s iPhone"
           },
           {
             "source" : "Hardik’s iPhone",
-            "qty" : 45.642288227393848,
-            "date" : "2026-12-15 16:58:00 +0530"
-          },
-          {
-            "source" : "Hardik’s iPhone",
-            "qty" : 45.642288227393848,
-            "date" : "2026-12-15 16:59:00 +0530"
-          },
-          {
-            "source" : "Hardik’s iPhone",
-            "qty" : 45.642288227393841,
-            "date" : "2026-12-15 17:00:00 +0530"
-          },
-          {
-            "date" : "2026-12-15 17:01:00 +0530",
             "qty" : 44.724486222647464,
-            "source" : "Hardik’s iPhone"
+            "date" : "2026-12-15 17:01:00 +0530"
           },
           {
             "date" : "2026-12-15 17:02:00 +0530",
@@ -762,14 +1344,14 @@
             "source" : "Hardik’s iPhone"
           },
           {
-            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 17:03:00 +0530",
-            "qty" : 21.235272701922185
+            "qty" : 21.235272701922185,
+            "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 8,
+            "date" : "2026-12-15 17:04:00 +0530",
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 17:04:00 +0530"
+            "qty" : 8
           },
           {
             "date" : "2026-12-15 18:17:00 +0530",
@@ -782,43 +1364,43 @@
             "qty" : 18.821609223718646
           },
           {
-            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 18:19:00 +0530",
-            "qty" : 18.821609223718646
-          },
-          {
             "qty" : 18.821609223718646,
-            "date" : "2026-12-15 18:20:00 +0530",
             "source" : "Hardik’s iPhone"
           },
           {
+            "qty" : 18.821609223718646,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 18:20:00 +0530"
+          },
+          {
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 18:21:00 +0530",
-            "qty" : 18.821609223718649,
-            "source" : "Hardik’s iPhone"
-          },
-          {
-            "qty" : 18.821609223718649,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 18:22:00 +0530"
-          },
-          {
-            "qty" : 18.821609223718646,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 18:23:00 +0530"
-          },
-          {
-            "date" : "2026-12-15 18:24:00 +0530",
-            "source" : "Hardik’s iPhone",
             "qty" : 18.821609223718649
           },
           {
+            "qty" : 18.821609223718649,
+            "date" : "2026-12-15 18:22:00 +0530",
+            "source" : "Hardik’s iPhone"
+          },
+          {
             "source" : "Hardik’s iPhone",
+            "qty" : 18.821609223718646,
+            "date" : "2026-12-15 18:23:00 +0530"
+          },
+          {
+            "qty" : 18.821609223718649,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 18:24:00 +0530"
+          },
+          {
             "date" : "2026-12-15 18:25:00 +0530",
+            "source" : "Hardik’s iPhone",
             "qty" : 18.821609223718646
           },
           {
-            "qty" : 13.724382295127732,
             "date" : "2026-12-15 18:26:00 +0530",
+            "qty" : 13.724382295127732,
             "source" : "Hardik’s iPhone"
           },
           {
@@ -827,29 +1409,29 @@
             "source" : "Hardik’s iPhone"
           },
           {
-            "date" : "2026-12-15 18:28:00 +0530",
+            "source" : "Hardik’s iPhone",
+            "qty" : 10.582058324651523,
+            "date" : "2026-12-15 18:28:00 +0530"
+          },
+          {
+            "date" : "2026-12-15 18:29:00 +0530",
             "qty" : 10.582058324651523,
             "source" : "Hardik’s iPhone"
           },
           {
             "source" : "Hardik’s iPhone",
-            "qty" : 10.582058324651523,
-            "date" : "2026-12-15 18:29:00 +0530"
-          },
-          {
             "date" : "2026-12-15 18:30:00 +0530",
-            "qty" : 10.582058324651522,
-            "source" : "Hardik’s iPhone"
+            "qty" : 10.582058324651522
           },
           {
+            "source" : "Hardik’s iPhone",
             "qty" : 10.582058324651523,
-            "date" : "2026-12-15 18:31:00 +0530",
-            "source" : "Hardik’s iPhone"
+            "date" : "2026-12-15 18:31:00 +0530"
           },
           {
-            "qty" : 10.582058324651523,
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 18:32:00 +0530",
-            "source" : "Hardik’s iPhone"
+            "qty" : 10.582058324651523
           },
           {
             "date" : "2026-12-15 18:33:00 +0530",
@@ -857,9 +1439,9 @@
             "qty" : 10.582058324651523
           },
           {
-            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 18:34:00 +0530",
-            "qty" : 6.3777768129687082
+            "qty" : 6.3777768129687082,
+            "source" : "Hardik’s iPhone"
           },
           {
             "date" : "2026-12-15 18:59:00 +0530",
@@ -867,13 +1449,13 @@
             "qty" : 33.575388947302095
           },
           {
-            "qty" : 11.424611052697905,
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 19:00:00 +0530"
+            "date" : "2026-12-15 19:00:00 +0530",
+            "qty" : 11.424611052697905
           },
           {
-            "source" : "Hardik’s iPhone",
             "qty" : 11.764879990347064,
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 19:15:00 +0530"
           },
           {
@@ -883,58 +1465,58 @@
           },
           {
             "qty" : 17.577394663442909,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 19:17:00 +0530"
+            "date" : "2026-12-15 19:17:00 +0530",
+            "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 17.577394663442909,
             "date" : "2026-12-15 19:18:00 +0530",
+            "qty" : 17.577394663442909,
             "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 17.577394663442913,
             "date" : "2026-12-15 19:19:00 +0530",
+            "qty" : 17.577394663442913,
             "source" : "Hardik’s iPhone"
           },
           {
-            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 19:20:00 +0530",
+            "source" : "Hardik’s iPhone",
             "qty" : 17.577394663442913
           },
           {
+            "qty" : 17.577394663442909,
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 19:21:00 +0530",
-            "qty" : 17.577394663442909
+            "date" : "2026-12-15 19:21:00 +0530"
           },
           {
-            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 19:22:00 +0530",
+            "qty" : 17.577394663442909,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "qty" : 17.577394663442909,
+            "date" : "2026-12-15 19:23:00 +0530"
+          },
+          {
+            "date" : "2026-12-15 19:24:00 +0530",
+            "source" : "Hardik’s iPhone",
             "qty" : 17.577394663442909
           },
           {
-            "qty" : 17.577394663442909,
-            "date" : "2026-12-15 19:23:00 +0530",
-            "source" : "Hardik’s iPhone"
-          },
-          {
-            "qty" : 17.577394663442909,
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 19:24:00 +0530"
-          },
-          {
-            "qty" : 10.390140378617566,
             "date" : "2026-12-15 19:25:00 +0530",
-            "source" : "Hardik’s iPhone"
+            "qty" : 10.390140378617566
           },
           {
-            "qty" : 23.269740071158026,
             "source" : "Hardik’s iPhone",
+            "qty" : 23.269740071158026,
             "date" : "2026-12-15 19:26:00 +0530"
           },
           {
-            "qty" : 23.269740071158026,
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 19:27:00 +0530",
-            "source" : "Hardik’s iPhone"
+            "qty" : 23.269740071158026
           },
           {
             "qty" : 23.269740071158029,
@@ -943,98 +1525,98 @@
           },
           {
             "qty" : 23.269740071158026,
-            "date" : "2026-12-15 19:29:00 +0530",
-            "source" : "Hardik’s iPhone"
-          },
-          {
             "source" : "Hardik’s iPhone",
-            "qty" : 23.269740071158026,
-            "date" : "2026-12-15 19:30:00 +0530"
+            "date" : "2026-12-15 19:29:00 +0530"
           },
           {
-            "date" : "2026-12-15 19:31:00 +0530",
+            "date" : "2026-12-15 19:30:00 +0530",
             "qty" : 23.269740071158026,
             "source" : "Hardik’s iPhone"
           },
           {
-            "date" : "2026-12-15 19:32:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 23.269740071158029
-          },
-          {
-            "source" : "Hardik’s iPhone",
             "qty" : 23.269740071158026,
-            "date" : "2026-12-15 19:33:00 +0530"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 19:31:00 +0530"
+          },
+          {
+            "qty" : 23.269740071158029,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 19:32:00 +0530"
           },
           {
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 19:34:00 +0530",
+            "date" : "2026-12-15 19:33:00 +0530",
             "qty" : 23.269740071158026
           },
           {
+            "date" : "2026-12-15 19:34:00 +0530",
+            "qty" : 23.269740071158026,
+            "source" : "Hardik’s iPhone"
+          },
+          {
             "date" : "2026-12-15 19:35:00 +0530",
-            "qty" : 14.220767019626976,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "qty" : 14.220767019626976
           },
           {
             "source" : "Hardik’s iPhone",
-            "qty" : 53.030458676197561,
-            "date" : "2026-12-15 19:36:00 +0530"
+            "date" : "2026-12-15 19:36:00 +0530",
+            "qty" : 53.030458676197561
           },
           {
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 19:37:00 +0530",
-            "qty" : 16.969541323802439,
-            "source" : "Hardik’s iPhone"
+            "qty" : 16.969541323802439
           },
           {
-            "date" : "2026-12-15 21:00:00 +0530",
             "qty" : 19,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 21:00:00 +0530"
           },
           {
-            "qty" : 11,
             "date" : "2026-12-15 22:00:00 +0530",
+            "source" : "Hardik’s iPhone",
+            "qty" : 11
+          },
+          {
+            "qty" : 24.272036616006169,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 22:16:00 +0530"
+          },
+          {
+            "qty" : 44.249052162739247,
+            "date" : "2026-12-15 22:17:00 +0530",
             "source" : "Hardik’s iPhone"
           },
           {
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 22:16:00 +0530",
-            "qty" : 24.272036616006169
-          },
-          {
-            "qty" : 44.249052162739247,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 22:17:00 +0530"
-          },
-          {
-            "qty" : 44.249052162739247,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 22:18:00 +0530"
-          },
-          {
-            "qty" : 44.249052162739247,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 22:19:00 +0530"
-          },
-          {
-            "date" : "2026-12-15 22:20:00 +0530",
+            "date" : "2026-12-15 22:18:00 +0530",
             "qty" : 44.249052162739247,
             "source" : "Hardik’s iPhone"
           },
           {
+            "date" : "2026-12-15 22:19:00 +0530",
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 22:21:00 +0530",
-            "qty" : 39.731754733036837
+            "qty" : 44.249052162739247
           },
           {
+            "source" : "Hardik’s iPhone",
+            "qty" : 44.249052162739247,
+            "date" : "2026-12-15 22:20:00 +0530"
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "qty" : 39.731754733036837,
+            "date" : "2026-12-15 22:21:00 +0530"
+          },
+          {
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 22:35:00 +0530",
-            "qty" : 10.039251802663777,
-            "source" : "Hardik’s iPhone"
+            "qty" : 10.039251802663777
           },
           {
-            "date" : "2026-12-15 22:36:00 +0530",
+            "qty" : 39.359124334884349,
             "source" : "Hardik’s iPhone",
-            "qty" : 39.359124334884349
+            "date" : "2026-12-15 22:36:00 +0530"
           },
           {
             "date" : "2026-12-15 22:37:00 +0530",
@@ -1047,14 +1629,14 @@
             "qty" : 39.359124334884349
           },
           {
-            "qty" : 37.883375192683182,
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 22:39:00 +0530"
+            "date" : "2026-12-15 22:39:00 +0530",
+            "qty" : 37.883375192683182
           },
           {
-            "date" : "2026-12-15 22:52:00 +0530",
+            "source" : "Hardik’s iPhone",
             "qty" : 15.859920844784973,
-            "source" : "Hardik’s iPhone"
+            "date" : "2026-12-15 22:52:00 +0530"
           },
           {
             "date" : "2026-12-15 22:53:00 +0530",
@@ -1062,24 +1644,24 @@
             "source" : "Hardik’s iPhone"
           },
           {
-            "date" : "2026-12-15 23:07:00 +0530",
+            "source" : "Hardik’s iPhone",
             "qty" : 2.4506399874770923,
-            "source" : "Hardik’s iPhone"
+            "date" : "2026-12-15 23:07:00 +0530"
           },
           {
-            "date" : "2026-12-15 23:08:00 +0530",
             "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 23:08:00 +0530",
             "qty" : 27.870995571163693
           },
           {
+            "qty" : 27.870995571163697,
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 23:09:00 +0530",
-            "qty" : 27.870995571163697
+            "date" : "2026-12-15 23:09:00 +0530"
           },
           {
-            "date" : "2026-12-15 23:10:00 +0530",
             "qty" : 27.870995571163693,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 23:10:00 +0530"
           },
           {
             "date" : "2026-12-15 23:11:00 +0530",
@@ -1092,9 +1674,9 @@
             "qty" : 19.065377727868128
           },
           {
+            "qty" : 26.300368125179332,
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 23:18:00 +0530",
-            "qty" : 26.300368125179332
+            "date" : "2026-12-15 23:18:00 +0530"
           },
           {
             "qty" : 33.854817417784595,
@@ -1102,13 +1684,13 @@
             "date" : "2026-12-15 23:19:00 +0530"
           },
           {
-            "source" : "Hardik’s iPhone",
+            "qty" : 33.854817417784595,
             "date" : "2026-12-15 23:20:00 +0530",
-            "qty" : 33.854817417784595
+            "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 33.854817417784588,
             "date" : "2026-12-15 23:21:00 +0530",
+            "qty" : 33.854817417784588,
             "source" : "Hardik’s iPhone"
           },
           {
@@ -1117,24 +1699,24 @@
             "source" : "Hardik’s iPhone"
           },
           {
+            "qty" : 33.854817417784588,
             "date" : "2026-12-15 23:23:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 33.854817417784588
+            "source" : "Hardik’s iPhone"
           },
           {
             "date" : "2026-12-15 23:24:00 +0530",
-            "qty" : 33.854817417784581,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "qty" : 33.854817417784581
           },
           {
-            "date" : "2026-12-15 23:25:00 +0530",
             "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 23:25:00 +0530",
             "qty" : 33.854817417784588
           },
           {
             "qty" : 33.854817417784581,
-            "date" : "2026-12-15 23:26:00 +0530",
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 23:26:00 +0530"
           },
           {
             "qty" : 28.861092532543928,
@@ -1142,54 +1724,54 @@
             "source" : "Hardik’s iPhone"
           },
           {
-            "date" : "2026-12-15 23:30:00 +0530",
+            "qty" : 16.514379170144004,
             "source" : "Hardik’s iPhone",
-            "qty" : 16.514379170144004
+            "date" : "2026-12-15 23:30:00 +0530"
           },
           {
+            "qty" : 20.536579663259126,
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 23:31:00 +0530",
-            "qty" : 20.536579663259126
+            "date" : "2026-12-15 23:31:00 +0530"
           },
           {
-            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 23:32:00 +0530",
+            "source" : "Hardik’s iPhone",
             "qty" : 20.536579663259129
           },
           {
-            "date" : "2026-12-15 23:33:00 +0530",
             "qty" : 20.536579663259129,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 23:33:00 +0530"
+          },
+          {
+            "qty" : 20.536579663259126,
+            "date" : "2026-12-15 23:34:00 +0530",
             "source" : "Hardik’s iPhone"
           },
           {
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 23:34:00 +0530",
+            "date" : "2026-12-15 23:35:00 +0530",
             "qty" : 20.536579663259126
           },
           {
-            "qty" : 20.536579663259126,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 23:35:00 +0530"
-          },
-          {
             "date" : "2026-12-15 23:36:00 +0530",
-            "qty" : 20.536579663259126,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "qty" : 20.536579663259126
           },
           {
-            "date" : "2026-12-15 23:37:00 +0530",
             "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 23:37:00 +0530",
             "qty" : 14.266142850301243
           },
           {
+            "date" : "2026-12-16 00:25:00 +0530",
             "qty" : 24.704915571034714,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-16 00:25:00 +0530"
+            "source" : "Hardik’s iPhone"
           },
           {
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-16 00:26:00 +0530",
-            "qty" : 27.844678829269395,
-            "source" : "Hardik’s iPhone"
+            "qty" : 27.844678829269395
           },
           {
             "source" : "Hardik’s iPhone",
@@ -1198,23 +1780,158 @@
           },
           {
             "qty" : 27.844678829269398,
-            "date" : "2026-12-16 00:28:00 +0530",
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-16 00:28:00 +0530"
           },
           {
-            "source" : "Hardik’s iPhone",
             "date" : "2026-12-16 00:29:00 +0530",
-            "qty" : 27.844678829269398
+            "qty" : 27.844678829269398,
+            "source" : "Hardik’s iPhone"
           },
           {
             "date" : "2026-12-16 00:30:00 +0530",
-            "qty" : 27.844678829269398,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "qty" : 27.844678829269398
           },
           {
             "qty" : 8.0716902826182917,
             "date" : "2026-12-16 00:31:00 +0530",
             "source" : "Hardik’s iPhone"
+          },
+          {
+            "qty" : 3.1586640518180391,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-16 08:14:00 +0530"
+          },
+          {
+            "qty" : 4.9666782951929127,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-16 08:15:00 +0530"
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "qty" : 4.9666782951929127,
+            "date" : "2026-12-16 08:16:00 +0530"
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-16 08:17:00 +0530",
+            "qty" : 4.9666782951929127
+          },
+          {
+            "date" : "2026-12-16 08:18:00 +0530",
+            "qty" : 4.9666782951929127,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "date" : "2026-12-16 08:19:00 +0530",
+            "source" : "Hardik’s iPhone",
+            "qty" : 4.9666782951929127
+          },
+          {
+            "qty" : 4.9666782951929118,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-16 08:20:00 +0530"
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-16 08:21:00 +0530",
+            "qty" : 4.9666782951929118
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-16 08:22:00 +0530",
+            "qty" : 2.0745878818315724
+          },
+          {
+            "date" : "2026-12-16 08:27:00 +0530",
+            "qty" : 31.017698631298781,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "qty" : 33.037590977393585,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-16 08:28:00 +0530"
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-16 08:29:00 +0530",
+            "qty" : 33.037590977393592
+          },
+          {
+            "qty" : 33.037590977393592,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-16 08:30:00 +0530"
+          },
+          {
+            "date" : "2026-12-16 08:31:00 +0530",
+            "qty" : 33.037590977393592,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-16 08:32:00 +0530",
+            "qty" : 33.037590977393592
+          },
+          {
+            "qty" : 33.037590977393592,
+            "date" : "2026-12-16 08:33:00 +0530",
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "qty" : 33.037590977393585,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-16 08:34:00 +0530"
+          },
+          {
+            "qty" : 42.833224437871522,
+            "date" : "2026-12-16 08:35:00 +0530",
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "date" : "2026-12-16 08:36:00 +0530",
+            "qty" : 4.8859400890745484,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "date" : "2026-12-16 08:50:00 +0530",
+            "source" : "Hardik’s iPhone",
+            "qty" : 27.835112277276366
+          },
+          {
+            "qty" : 31.338758626860908,
+            "date" : "2026-12-16 08:51:00 +0530",
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "date" : "2026-12-16 08:52:00 +0530",
+            "qty" : 31.338758626860908,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "date" : "2026-12-16 08:53:00 +0530",
+            "qty" : 31.338758626860905,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "qty" : 31.338758626860905,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-16 08:54:00 +0530"
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "qty" : 31.338758626860901,
+            "date" : "2026-12-16 08:55:00 +0530"
+          },
+          {
+            "qty" : 31.338758626860901,
+            "date" : "2026-12-16 08:56:00 +0530",
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "date" : "2026-12-16 08:57:00 +0530",
+            "source" : "Hardik’s iPhone",
+            "qty" : 11.132335961558184
           }
         ]
       },
@@ -1223,68 +1940,68 @@
         "units" : "km",
         "data" : [
           {
-            "date" : "2026-12-15 00:01:00 +0530",
-            "qty" : 0.025486483814939162,
-            "source" : "Hardik’s iPhone"
-          },
-          {
-            "qty" : 0.037458754022595492,
-            "date" : "2026-12-15 00:02:00 +0530",
-            "source" : "Hardik’s iPhone"
-          },
-          {
-            "date" : "2026-12-15 00:03:00 +0530",
-            "qty" : 0.037458754022595492,
-            "source" : "Hardik’s iPhone"
-          },
-          {
-            "date" : "2026-12-15 00:04:00 +0530",
             "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 00:01:00 +0530",
+            "qty" : 0.025486483814939162
+          },
+          {
+            "date" : "2026-12-15 00:02:00 +0530",
+            "qty" : 0.037458754022595492,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "qty" : 0.037458754022595492,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 00:03:00 +0530"
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 00:04:00 +0530",
             "qty" : 0.01611123821066944
           },
           {
-            "qty" : 0.034973867101594808,
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 09:04:00 +0530",
-            "source" : "Hardik’s iPhone"
+            "qty" : 0.034973867101594808
           },
           {
-            "qty" : 0.00013850915060619251,
             "source" : "Hardik’s iPhone",
+            "qty" : 0.00013850915060619251,
             "date" : "2026-12-15 09:58:00 +0530"
           },
           {
             "qty" : 0.0093707273094827698,
-            "date" : "2026-12-15 09:59:00 +0530",
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 09:59:00 +0530"
           },
           {
-            "date" : "2026-12-15 10:00:00 +0530",
+            "qty" : 0.0093707273094827681,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 10:00:00 +0530"
+          },
+          {
+            "date" : "2026-12-15 10:01:00 +0530",
+            "source" : "Hardik’s iPhone",
+            "qty" : 0.0093707273094827681
+          },
+          {
+            "date" : "2026-12-15 10:02:00 +0530",
             "source" : "Hardik’s iPhone",
             "qty" : 0.0093707273094827681
           },
           {
             "qty" : 0.0093707273094827681,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 10:01:00 +0530"
-          },
-          {
-            "qty" : 0.0093707273094827681,
-            "date" : "2026-12-15 10:02:00 +0530",
+            "date" : "2026-12-15 10:03:00 +0530",
             "source" : "Hardik’s iPhone"
-          },
-          {
-            "qty" : 0.0093707273094827681,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 10:03:00 +0530"
-          },
-          {
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 10:04:00 +0530",
-            "qty" : 0.0093707273094827698
           },
           {
             "source" : "Hardik’s iPhone",
             "qty" : 0.0093707273094827698,
+            "date" : "2026-12-15 10:04:00 +0530"
+          },
+          {
+            "qty" : 0.0093707273094827698,
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 10:05:00 +0530"
           },
           {
@@ -1293,18 +2010,18 @@
             "source" : "Hardik’s iPhone"
           },
           {
-            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 10:07:00 +0530",
             "qty" : 0.0093707273094827716,
-            "date" : "2026-12-15 10:07:00 +0530"
+            "source" : "Hardik’s iPhone"
           },
           {
-            "source" : "Hardik’s iPhone",
+            "qty" : 0.0062546312243028238,
             "date" : "2026-12-15 10:08:00 +0530",
-            "qty" : 0.0062546312243028238
+            "source" : "Hardik’s iPhone"
           },
           {
-            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 10:09:00 +0530",
+            "source" : "Hardik’s iPhone",
             "qty" : 0.019105110758292715
           },
           {
@@ -1313,84 +2030,84 @@
             "source" : "Hardik’s iPhone"
           },
           {
-            "source" : "Hardik’s iPhone",
             "qty" : 0.019105110758292715,
-            "date" : "2026-12-15 10:11:00 +0530"
+            "date" : "2026-12-15 10:11:00 +0530",
+            "source" : "Hardik’s iPhone"
           },
           {
-            "date" : "2026-12-15 10:12:00 +0530",
             "qty" : 0.019105110758292718,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 10:12:00 +0530"
           },
           {
-            "date" : "2026-12-15 10:13:00 +0530",
             "qty" : 0.019105110758292715,
+            "date" : "2026-12-15 10:13:00 +0530",
             "source" : "Hardik’s iPhone"
           },
           {
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 10:14:00 +0530",
-            "qty" : 0.0077236056892994506,
-            "source" : "Hardik’s iPhone"
+            "qty" : 0.0077236056892994506
           },
           {
+            "date" : "2026-12-15 10:15:00 +0530",
             "qty" : 0.0028719313568214065,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 10:15:00 +0530"
+            "source" : "Hardik’s iPhone"
           },
           {
-            "date" : "2026-12-15 10:16:00 +0530",
+            "qty" : 0.012348256020124317,
             "source" : "Hardik’s iPhone",
-            "qty" : 0.012348256020124317
+            "date" : "2026-12-15 10:16:00 +0530"
           },
           {
-            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 10:17:00 +0530",
-            "qty" : 0.012348256020124319
-          },
-          {
-            "qty" : 0.012348256020124319,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 10:18:00 +0530"
-          },
-          {
-            "date" : "2026-12-15 10:19:00 +0530",
             "qty" : 0.012348256020124319,
             "source" : "Hardik’s iPhone"
           },
           {
+            "qty" : 0.012348256020124319,
+            "date" : "2026-12-15 10:18:00 +0530",
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "qty" : 0.012348256020124319,
             "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 10:19:00 +0530"
+          },
+          {
+            "qty" : 0.012348256020124319,
             "date" : "2026-12-15 10:20:00 +0530",
-            "qty" : 0.012348256020124319
+            "source" : "Hardik’s iPhone"
           },
           {
+            "qty" : 0.012348256020124321,
             "date" : "2026-12-15 10:21:00 +0530",
+            "source" : "Hardik’s iPhone"
+          },
+          {
             "source" : "Hardik’s iPhone",
-            "qty" : 0.012348256020124321
-          },
-          {
             "date" : "2026-12-15 10:22:00 +0530",
-            "qty" : 0.012348256020124323,
-            "source" : "Hardik’s iPhone"
+            "qty" : 0.012348256020124323
           },
           {
-            "date" : "2026-12-15 10:23:00 +0530",
             "qty" : 0.00012224380546522261,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 10:23:00 +0530"
           },
           {
             "qty" : 0.0017719155780318773,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 10:24:00 +0530"
+            "date" : "2026-12-15 10:24:00 +0530",
+            "source" : "Hardik’s iPhone"
           },
           {
+            "date" : "2026-12-15 10:25:00 +0530",
             "qty" : 0.024242077860073083,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 10:25:00 +0530"
+            "source" : "Hardik’s iPhone"
           },
           {
+            "date" : "2026-12-15 10:26:00 +0530",
             "qty" : 0.024242077860073083,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 10:26:00 +0530"
+            "source" : "Hardik’s iPhone"
           },
           {
             "date" : "2026-12-15 10:27:00 +0530",
@@ -1398,19 +2115,19 @@
             "source" : "Hardik’s iPhone"
           },
           {
-            "date" : "2026-12-15 11:23:00 +0530",
             "source" : "Hardik’s iPhone",
-            "qty" : 0.013510709657980121
+            "qty" : 0.013510709657980121,
+            "date" : "2026-12-15 11:23:00 +0530"
           },
           {
-            "qty" : 0.013977428110960838,
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 11:24:00 +0530",
-            "source" : "Hardik’s iPhone"
+            "qty" : 0.013977428110960838
           },
           {
             "qty" : 0.013977428110960836,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 11:25:00 +0530"
+            "date" : "2026-12-15 11:25:00 +0530",
+            "source" : "Hardik’s iPhone"
           },
           {
             "date" : "2026-12-15 11:26:00 +0530",
@@ -1418,24 +2135,24 @@
             "source" : "Hardik’s iPhone"
           },
           {
+            "qty" : 0.013977428110960838,
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 11:27:00 +0530",
-            "qty" : 0.013977428110960838
+            "date" : "2026-12-15 11:27:00 +0530"
           },
           {
-            "qty" : 0.013977428110960836,
             "source" : "Hardik’s iPhone",
+            "qty" : 0.013977428110960836,
             "date" : "2026-12-15 11:28:00 +0530"
           },
           {
             "date" : "2026-12-15 11:29:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 0.013977428110960838
+            "qty" : 0.013977428110960838,
+            "source" : "Hardik’s iPhone"
           },
           {
-            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 11:30:00 +0530",
-            "qty" : 0.015323271531755316
+            "qty" : 0.015323271531755316,
+            "source" : "Hardik’s iPhone"
           },
           {
             "qty" : 0.0018573604545672436,
@@ -1443,23 +2160,23 @@
             "date" : "2026-12-15 12:03:00 +0530"
           },
           {
-            "qty" : 0.028748930451732008,
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 12:04:00 +0530",
-            "source" : "Hardik’s iPhone"
+            "qty" : 0.028748930451732008
           },
           {
+            "qty" : 0.028748930451732005,
             "date" : "2026-12-15 12:05:00 +0530",
-            "qty" : 0.028748930451732005,
             "source" : "Hardik’s iPhone"
           },
           {
-            "date" : "2026-12-15 12:06:00 +0530",
+            "source" : "Hardik’s iPhone",
             "qty" : 0.028748930451732005,
-            "source" : "Hardik’s iPhone"
+            "date" : "2026-12-15 12:06:00 +0530"
           },
           {
-            "qty" : 0.028748930451732005,
             "date" : "2026-12-15 12:07:00 +0530",
+            "qty" : 0.028748930451732005,
             "source" : "Hardik’s iPhone"
           },
           {
@@ -1469,63 +2186,63 @@
           },
           {
             "qty" : 0.028748930451732005,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 12:09:00 +0530"
+            "date" : "2026-12-15 12:09:00 +0530",
+            "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 0.028748930451732001,
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 12:10:00 +0530",
-            "source" : "Hardik’s iPhone"
+            "qty" : 0.028748930451732001
           },
           {
-            "qty" : 0.028748930451732001,
             "date" : "2026-12-15 12:11:00 +0530",
+            "qty" : 0.028748930451732001,
             "source" : "Hardik’s iPhone"
           },
           {
-            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 12:12:00 +0530",
+            "source" : "Hardik’s iPhone",
             "qty" : 0.0058823527613212859
           },
           {
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 12:14:00 +0530",
-            "qty" : 0.0043873173567110357
+            "qty" : 0.0043873173567110357,
+            "date" : "2026-12-15 12:14:00 +0530"
           },
           {
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 12:15:00 +0530",
-            "source" : "Hardik’s iPhone",
             "qty" : 0.0081618030387828437
           },
           {
             "source" : "Hardik’s iPhone",
-            "qty" : 0.0081618030387828437,
-            "date" : "2026-12-15 12:16:00 +0530"
+            "date" : "2026-12-15 12:16:00 +0530",
+            "qty" : 0.0081618030387828437
           },
           {
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 12:17:00 +0530",
-            "qty" : 0.0081618030387828437,
-            "source" : "Hardik’s iPhone"
-          },
-          {
-            "date" : "2026-12-15 12:18:00 +0530",
-            "qty" : 0.0081618030387828437,
-            "source" : "Hardik’s iPhone"
-          },
-          {
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 12:19:00 +0530",
-            "qty" : 0.0081618030387828455
-          },
-          {
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 12:20:00 +0530",
             "qty" : 0.0081618030387828437
           },
           {
             "qty" : 0.0081618030387828437,
-            "date" : "2026-12-15 12:21:00 +0530",
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 12:18:00 +0530"
+          },
+          {
+            "qty" : 0.0081618030387828455,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 12:19:00 +0530"
+          },
+          {
+            "date" : "2026-12-15 12:20:00 +0530",
+            "qty" : 0.0081618030387828437,
             "source" : "Hardik’s iPhone"
+          },
+          {
+            "date" : "2026-12-15 12:21:00 +0530",
+            "source" : "Hardik’s iPhone",
+            "qty" : 0.0081618030387828437
           },
           {
             "qty" : 0.0081618030387828437,
@@ -1533,9 +2250,9 @@
             "date" : "2026-12-15 12:22:00 +0530"
           },
           {
-            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 12:23:00 +0530",
-            "qty" : 0.0047413936117726967
+            "qty" : 0.0047413936117726967,
+            "source" : "Hardik’s iPhone"
           },
           {
             "date" : "2026-12-15 12:24:00 +0530",
@@ -1549,57 +2266,57 @@
           },
           {
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 12:26:00 +0530",
-            "qty" : 0.026904681367100367
+            "qty" : 0.026904681367100367,
+            "date" : "2026-12-15 12:26:00 +0530"
           },
           {
+            "date" : "2026-12-15 12:27:00 +0530",
             "source" : "Hardik’s iPhone",
-            "qty" : 0.013480956373926233,
-            "date" : "2026-12-15 12:27:00 +0530"
+            "qty" : 0.013480956373926233
           },
           {
-            "qty" : 0.018011225994975469,
+            "date" : "2026-12-15 13:12:00 +0530",
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 13:12:00 +0530"
+            "qty" : 0.018011225994975469
           },
           {
-            "date" : "2026-12-15 13:13:00 +0530",
             "qty" : 0.02141888406311555,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 13:13:00 +0530"
           },
           {
             "qty" : 0.021418884063115554,
-            "date" : "2026-12-15 13:14:00 +0530",
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 13:14:00 +0530"
           },
           {
             "date" : "2026-12-15 13:15:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 0.021418884063115554
-          },
-          {
-            "qty" : 0.02141888406311555,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 13:16:00 +0530"
-          },
-          {
             "qty" : 0.021418884063115554,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 13:17:00 +0530"
+            "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 0.021418884063115554,
             "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 13:16:00 +0530",
+            "qty" : 0.02141888406311555
+          },
+          {
+            "date" : "2026-12-15 13:17:00 +0530",
+            "qty" : 0.021418884063115554,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "qty" : 0.021418884063115554,
             "date" : "2026-12-15 13:18:00 +0530"
           },
           {
-            "qty" : 0.021418884063115557,
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 13:19:00 +0530"
+            "date" : "2026-12-15 13:19:00 +0530",
+            "qty" : 0.021418884063115557
           },
           {
-            "date" : "2026-12-15 13:20:00 +0530",
             "qty" : 0.0009193759838671163,
+            "date" : "2026-12-15 13:20:00 +0530",
             "source" : "Hardik’s iPhone"
           },
           {
@@ -1609,28 +2326,28 @@
           },
           {
             "qty" : 0.038457346491234945,
-            "date" : "2026-12-15 13:31:00 +0530",
-            "source" : "Hardik’s iPhone"
-          },
-          {
-            "qty" : 0.038457346491234952,
-            "date" : "2026-12-15 13:32:00 +0530",
-            "source" : "Hardik’s iPhone"
-          },
-          {
-            "date" : "2026-12-15 13:33:00 +0530",
-            "qty" : 0.038457346491234952,
-            "source" : "Hardik’s iPhone"
-          },
-          {
             "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 13:31:00 +0530"
+          },
+          {
+            "date" : "2026-12-15 13:32:00 +0530",
             "qty" : 0.038457346491234952,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "qty" : 0.038457346491234952,
+            "date" : "2026-12-15 13:33:00 +0530",
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "qty" : 0.038457346491234952,
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 13:34:00 +0530"
           },
           {
-            "source" : "Hardik’s iPhone",
+            "qty" : 0.038457346491234952,
             "date" : "2026-12-15 13:35:00 +0530",
-            "qty" : 0.038457346491234952
+            "source" : "Hardik’s iPhone"
           },
           {
             "date" : "2026-12-15 13:36:00 +0530",
@@ -1639,8 +2356,8 @@
           },
           {
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 13:37:00 +0530",
-            "qty" : 0.038457346491234952
+            "qty" : 0.038457346491234952,
+            "date" : "2026-12-15 13:37:00 +0530"
           },
           {
             "date" : "2026-12-15 13:38:00 +0530",
@@ -1648,9 +2365,9 @@
             "qty" : 0.038457346491234959
           },
           {
+            "qty" : 0.038457346491234959,
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 13:39:00 +0530",
-            "qty" : 0.038457346491234959
+            "date" : "2026-12-15 13:39:00 +0530"
           },
           {
             "date" : "2026-12-15 13:40:00 +0530",
@@ -1658,14 +2375,14 @@
             "source" : "Hardik’s iPhone"
           },
           {
-            "date" : "2026-12-15 13:57:00 +0530",
             "qty" : 0.017123674226924776,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 13:57:00 +0530"
           },
           {
             "source" : "Hardik’s iPhone",
-            "qty" : 0.0006389741544474075,
-            "date" : "2026-12-15 14:12:00 +0530"
+            "date" : "2026-12-15 14:12:00 +0530",
+            "qty" : 0.0006389741544474075
           },
           {
             "source" : "Hardik’s iPhone",
@@ -1673,24 +2390,24 @@
             "qty" : 0.0010577605802796659
           },
           {
-            "date" : "2026-12-15 14:14:00 +0530",
             "qty" : 0.0010577605802796657,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 14:14:00 +0530"
           },
           {
+            "source" : "Hardik’s iPhone",
             "qty" : 0.0010577605802796657,
-            "date" : "2026-12-15 14:15:00 +0530",
-            "source" : "Hardik’s iPhone"
+            "date" : "2026-12-15 14:15:00 +0530"
           },
           {
             "date" : "2026-12-15 14:16:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 0.0010577605802796657
+            "qty" : 0.0010577605802796657,
+            "source" : "Hardik’s iPhone"
           },
           {
+            "date" : "2026-12-15 14:17:00 +0530",
             "qty" : 0.0010577605802796655,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 14:17:00 +0530"
+            "source" : "Hardik’s iPhone"
           },
           {
             "date" : "2026-12-15 14:18:00 +0530",
@@ -1699,8 +2416,8 @@
           },
           {
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 14:19:00 +0530",
-            "qty" : 0.0010577605802796657
+            "qty" : 0.0010577605802796657,
+            "date" : "2026-12-15 14:19:00 +0530"
           },
           {
             "qty" : 0.0010577605802796655,
@@ -1708,33 +2425,33 @@
             "source" : "Hardik’s iPhone"
           },
           {
-            "date" : "2026-12-15 14:21:00 +0530",
             "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 14:21:00 +0530",
             "qty" : 0.00090231157030583266
           },
           {
-            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 14:28:00 +0530",
-            "qty" : 0.015416178517043591
+            "qty" : 0.015416178517043591,
+            "source" : "Hardik’s iPhone"
           },
           {
-            "date" : "2026-12-15 15:31:00 +0530",
             "qty" : 0.0019549340988551699,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 15:31:00 +0530"
           },
           {
             "date" : "2026-12-15 15:32:00 +0530",
-            "qty" : 0.0073728934468097352,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "qty" : 0.0073728934468097352
           },
           {
-            "source" : "Hardik’s iPhone",
             "qty" : 0.0073728934468097352,
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 15:33:00 +0530"
           },
           {
-            "date" : "2026-12-15 15:34:00 +0530",
             "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 15:34:00 +0530",
             "qty" : 0.0073728934468097352
           },
           {
@@ -1743,9 +2460,9 @@
             "source" : "Hardik’s iPhone"
           },
           {
+            "date" : "2026-12-15 15:36:00 +0530",
             "qty" : 0.0073728934468097369,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 15:36:00 +0530"
+            "source" : "Hardik’s iPhone"
           },
           {
             "date" : "2026-12-15 15:37:00 +0530",
@@ -1753,49 +2470,49 @@
             "source" : "Hardik’s iPhone"
           },
           {
-            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 15:38:00 +0530",
-            "qty" : 0.0073728934468097369
-          },
-          {
-            "date" : "2026-12-15 15:39:00 +0530",
-            "qty" : 0.0073728934468097361,
+            "qty" : 0.0073728934468097369,
             "source" : "Hardik’s iPhone"
           },
           {
+            "source" : "Hardik’s iPhone",
+            "qty" : 0.0073728934468097361,
+            "date" : "2026-12-15 15:39:00 +0530"
+          },
+          {
+            "date" : "2026-12-15 15:40:00 +0530",
             "qty" : 0.0072335865786433123,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 15:40:00 +0530"
+            "source" : "Hardik’s iPhone"
           },
           {
             "source" : "Hardik’s iPhone",
-            "qty" : 0.0072858812436461451,
-            "date" : "2026-12-15 15:42:00 +0530"
+            "date" : "2026-12-15 15:42:00 +0530",
+            "qty" : 0.0072858812436461451
           },
           {
+            "date" : "2026-12-15 16:22:00 +0530",
             "qty" : 0.0071753141868010481,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 16:22:00 +0530"
+            "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 0.012631837960283622,
+            "date" : "2026-12-15 16:23:00 +0530",
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 16:23:00 +0530"
+            "qty" : 0.012631837960283622
           },
           {
             "date" : "2026-12-15 16:24:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 0.012631837960283622
+            "qty" : 0.012631837960283622,
+            "source" : "Hardik’s iPhone"
           },
           {
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 16:25:00 +0530",
-            "qty" : 0.012631837960283622
+            "qty" : 0.012631837960283622,
+            "date" : "2026-12-15 16:25:00 +0530"
           },
           {
+            "date" : "2026-12-15 16:26:00 +0530",
             "source" : "Hardik’s iPhone",
-            "qty" : 0.012631837960283623,
-            "date" : "2026-12-15 16:26:00 +0530"
+            "qty" : 0.012631837960283623
           },
           {
             "date" : "2026-12-15 16:27:00 +0530",
@@ -1803,24 +2520,24 @@
             "source" : "Hardik’s iPhone"
           },
           {
+            "qty" : 0.012631837960283623,
             "date" : "2026-12-15 16:28:00 +0530",
-            "qty" : 0.012631837960283623,
             "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 0.012631837960283623,
-            "date" : "2026-12-15 16:29:00 +0530",
-            "source" : "Hardik’s iPhone"
-          },
-          {
-            "date" : "2026-12-15 16:30:00 +0530",
-            "qty" : 0.012631837960283623,
-            "source" : "Hardik’s iPhone"
-          },
-          {
-            "qty" : 0.012631837960283622,
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 16:31:00 +0530"
+            "qty" : 0.012631837960283623,
+            "date" : "2026-12-15 16:29:00 +0530"
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "qty" : 0.012631837960283623,
+            "date" : "2026-12-15 16:30:00 +0530"
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 16:31:00 +0530",
+            "qty" : 0.012631837960283622
           },
           {
             "date" : "2026-12-15 16:32:00 +0530",
@@ -1838,18 +2555,18 @@
             "qty" : 0.038490782998771976
           },
           {
+            "date" : "2026-12-15 16:35:00 +0530",
             "qty" : 0.038490782998771976,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 16:35:00 +0530"
+            "source" : "Hardik’s iPhone"
           },
           {
             "qty" : 0.038490782998771976,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 16:36:00 +0530"
+            "date" : "2026-12-15 16:36:00 +0530",
+            "source" : "Hardik’s iPhone"
           },
           {
-            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 16:37:00 +0530",
+            "source" : "Hardik’s iPhone",
             "qty" : 0.038490782998771976
           },
           {
@@ -1858,59 +2575,59 @@
             "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 0.038490782998771976,
             "date" : "2026-12-15 16:39:00 +0530",
+            "qty" : 0.038490782998771976,
             "source" : "Hardik’s iPhone"
           },
           {
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 16:40:00 +0530",
-            "qty" : 0.024459213651722485
+            "qty" : 0.024459213651722485,
+            "date" : "2026-12-15 16:40:00 +0530"
+          },
+          {
+            "date" : "2026-12-15 16:41:00 +0530",
+            "qty" : 0.032834482005902263,
+            "source" : "Hardik’s iPhone"
           },
           {
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 16:41:00 +0530",
+            "date" : "2026-12-15 16:42:00 +0530",
             "qty" : 0.032834482005902263
           },
           {
-            "source" : "Hardik’s iPhone",
             "qty" : 0.032834482005902263,
-            "date" : "2026-12-15 16:42:00 +0530"
+            "date" : "2026-12-15 16:43:00 +0530",
+            "source" : "Hardik’s iPhone"
           },
           {
             "qty" : 0.032834482005902263,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 16:43:00 +0530"
-          },
-          {
             "date" : "2026-12-15 16:44:00 +0530",
-            "qty" : 0.032834482005902263,
             "source" : "Hardik’s iPhone"
           },
           {
-            "date" : "2026-12-15 16:45:00 +0530",
             "qty" : 0.01307506086333919,
+            "date" : "2026-12-15 16:45:00 +0530",
             "source" : "Hardik’s iPhone"
           },
           {
-            "date" : "2026-12-15 16:51:00 +0530",
             "source" : "Hardik’s iPhone",
-            "qty" : 0.010525834919403832
+            "qty" : 0.010525834919403832,
+            "date" : "2026-12-15 16:51:00 +0530"
           },
           {
             "date" : "2026-12-15 16:52:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 0.035600300024655064
+            "qty" : 0.035600300024655064,
+            "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 0.035600300024655064,
             "date" : "2026-12-15 16:53:00 +0530",
+            "qty" : 0.035600300024655064,
             "source" : "Hardik’s iPhone"
           },
           {
             "date" : "2026-12-15 16:54:00 +0530",
-            "qty" : 0.035600300024655071,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "qty" : 0.035600300024655071
           },
           {
             "date" : "2026-12-15 16:55:00 +0530",
@@ -1918,9 +2635,9 @@
             "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 0.035600300024655064,
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 16:56:00 +0530"
+            "date" : "2026-12-15 16:56:00 +0530",
+            "qty" : 0.035600300024655064
           },
           {
             "date" : "2026-12-15 16:57:00 +0530",
@@ -1928,13 +2645,13 @@
             "source" : "Hardik’s iPhone"
           },
           {
-            "date" : "2026-12-15 16:58:00 +0530",
             "qty" : 0.035600300024655064,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 16:58:00 +0530"
           },
           {
-            "date" : "2026-12-15 16:59:00 +0530",
             "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 16:59:00 +0530",
             "qty" : 0.035600300024655057
           },
           {
@@ -1943,19 +2660,19 @@
             "source" : "Hardik’s iPhone"
           },
           {
-            "date" : "2026-12-15 17:01:00 +0530",
             "source" : "Hardik’s iPhone",
-            "qty" : 0.035929926080380654
+            "qty" : 0.035929926080380654,
+            "date" : "2026-12-15 17:01:00 +0530"
           },
           {
             "qty" : 0.065072151289040578,
-            "date" : "2026-12-15 17:02:00 +0530",
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 17:02:00 +0530"
           },
           {
-            "qty" : 0.0150583445143901,
             "date" : "2026-12-15 17:03:00 +0530",
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "qty" : 0.0150583445143901
           },
           {
             "date" : "2026-12-15 17:04:00 +0530",
@@ -1964,48 +2681,48 @@
           },
           {
             "qty" : 0.0068855110752295019,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 18:17:00 +0530"
+            "date" : "2026-12-15 18:17:00 +0530",
+            "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 0.015707590411780398,
             "source" : "Hardik’s iPhone",
+            "qty" : 0.015707590411780398,
             "date" : "2026-12-15 18:18:00 +0530"
           },
           {
-            "qty" : 0.015707590411780398,
             "date" : "2026-12-15 18:19:00 +0530",
+            "qty" : 0.015707590411780398,
             "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 0.015707590411780395,
-            "date" : "2026-12-15 18:20:00 +0530",
-            "source" : "Hardik’s iPhone"
-          },
-          {
-            "qty" : 0.015707590411780395,
             "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 18:20:00 +0530",
+            "qty" : 0.015707590411780395
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "qty" : 0.015707590411780395,
             "date" : "2026-12-15 18:21:00 +0530"
           },
           {
-            "qty" : 0.015707590411780395,
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 18:22:00 +0530"
+            "date" : "2026-12-15 18:22:00 +0530",
+            "qty" : 0.015707590411780395
           },
           {
+            "date" : "2026-12-15 18:23:00 +0530",
             "source" : "Hardik’s iPhone",
-            "qty" : 0.015707590411780395,
-            "date" : "2026-12-15 18:23:00 +0530"
+            "qty" : 0.015707590411780395
           },
           {
-            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 18:24:00 +0530",
             "qty" : 0.015707590411780398,
-            "date" : "2026-12-15 18:24:00 +0530"
+            "source" : "Hardik’s iPhone"
           },
           {
+            "date" : "2026-12-15 18:25:00 +0530",
             "source" : "Hardik’s iPhone",
-            "qty" : 0.015707590411780395,
-            "date" : "2026-12-15 18:25:00 +0530"
+            "qty" : 0.015707590411780395
           },
           {
             "source" : "Hardik’s iPhone",
@@ -2013,29 +2730,29 @@
             "qty" : 0.010219655723952344
           },
           {
+            "qty" : 0.0068369093969994068,
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 18:27:00 +0530",
-            "qty" : 0.0068369093969994068
+            "date" : "2026-12-15 18:27:00 +0530"
           },
           {
+            "date" : "2026-12-15 18:28:00 +0530",
             "qty" : 0.006836909396999406,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 18:28:00 +0530"
-          },
-          {
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 18:29:00 +0530",
-            "qty" : 0.0068369093969994068
-          },
-          {
-            "qty" : 0.006836909396999406,
-            "date" : "2026-12-15 18:30:00 +0530",
             "source" : "Hardik’s iPhone"
           },
           {
-            "source" : "Hardik’s iPhone",
             "qty" : 0.0068369093969994068,
-            "date" : "2026-12-15 18:31:00 +0530"
+            "date" : "2026-12-15 18:29:00 +0530",
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "date" : "2026-12-15 18:30:00 +0530",
+            "qty" : 0.006836909396999406,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "date" : "2026-12-15 18:31:00 +0530",
+            "qty" : 0.0068369093969994068,
+            "source" : "Hardik’s iPhone"
           },
           {
             "date" : "2026-12-15 18:32:00 +0530",
@@ -2043,33 +2760,33 @@
             "qty" : 0.0068369093969994068
           },
           {
-            "source" : "Hardik’s iPhone",
             "qty" : 0.0068369093969994068,
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 18:33:00 +0530"
           },
           {
-            "qty" : 0.0041205860794560137,
             "date" : "2026-12-15 18:34:00 +0530",
+            "qty" : 0.0041205860794560137,
             "source" : "Hardik’s iPhone"
           },
           {
-            "date" : "2026-12-15 18:59:00 +0530",
+            "source" : "Hardik’s iPhone",
             "qty" : 0.025441481358530183,
-            "source" : "Hardik’s iPhone"
+            "date" : "2026-12-15 18:59:00 +0530"
+          },
+          {
+            "date" : "2026-12-15 19:00:00 +0530",
+            "source" : "Hardik’s iPhone",
+            "qty" : 0.0086569072835424952
           },
           {
             "source" : "Hardik’s iPhone",
-            "qty" : 0.0086569072835424952,
-            "date" : "2026-12-15 19:00:00 +0530"
+            "date" : "2026-12-15 19:15:00 +0530",
+            "qty" : 0.0083527214352453784
           },
           {
-            "qty" : 0.0083527214352453784,
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 19:15:00 +0530"
-          },
-          {
             "qty" : 0.012479437214962714,
-            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 19:16:00 +0530"
           },
           {
@@ -2084,42 +2801,42 @@
           },
           {
             "qty" : 0.012479437214962712,
-            "date" : "2026-12-15 19:19:00 +0530",
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 19:19:00 +0530"
           },
           {
             "date" : "2026-12-15 19:20:00 +0530",
+            "qty" : 0.012479437214962712,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "qty" : 0.01247943721496271,
             "source" : "Hardik’s iPhone",
-            "qty" : 0.012479437214962712
+            "date" : "2026-12-15 19:21:00 +0530"
           },
           {
             "qty" : 0.01247943721496271,
-            "date" : "2026-12-15 19:21:00 +0530",
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 19:22:00 +0530"
           },
           {
-            "date" : "2026-12-15 19:22:00 +0530",
-            "qty" : 0.01247943721496271,
-            "source" : "Hardik’s iPhone"
-          },
-          {
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 19:23:00 +0530",
-            "qty" : 0.01247943721496271,
-            "source" : "Hardik’s iPhone"
+            "qty" : 0.01247943721496271
           },
           {
-            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 19:24:00 +0530",
-            "qty" : 0.012479437214962712
+            "qty" : 0.012479437214962712,
+            "source" : "Hardik’s iPhone"
           },
           {
             "date" : "2026-12-15 19:25:00 +0530",
-            "qty" : 0.0073381976867428348,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "qty" : 0.0073381976867428348
           },
           {
-            "date" : "2026-12-15 19:26:00 +0530",
             "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 19:26:00 +0530",
             "qty" : 0.016398977247602253
           },
           {
@@ -2128,14 +2845,14 @@
             "qty" : 0.016398977247602253
           },
           {
-            "date" : "2026-12-15 19:28:00 +0530",
+            "qty" : 0.016398977247602253,
             "source" : "Hardik’s iPhone",
-            "qty" : 0.016398977247602253
+            "date" : "2026-12-15 19:28:00 +0530"
           },
           {
             "date" : "2026-12-15 19:29:00 +0530",
-            "qty" : 0.01639897724760225,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "qty" : 0.01639897724760225
           },
           {
             "qty" : 0.016398977247602253,
@@ -2148,29 +2865,29 @@
             "source" : "Hardik’s iPhone"
           },
           {
+            "date" : "2026-12-15 19:32:00 +0530",
             "qty" : 0.016398977247602253,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 19:32:00 +0530"
-          },
-          {
-            "qty" : 0.016398977247602253,
-            "date" : "2026-12-15 19:33:00 +0530",
             "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 0.016398977247602253,
+            "date" : "2026-12-15 19:33:00 +0530",
             "source" : "Hardik’s iPhone",
+            "qty" : 0.016398977247602253
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "qty" : 0.016398977247602253,
             "date" : "2026-12-15 19:34:00 +0530"
           },
           {
+            "source" : "Hardik’s iPhone",
             "qty" : 0.010021858176549443,
-            "date" : "2026-12-15 19:35:00 +0530",
-            "source" : "Hardik’s iPhone"
+            "date" : "2026-12-15 19:35:00 +0530"
           },
           {
-            "qty" : 0.038772267533674153,
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 19:36:00 +0530",
-            "source" : "Hardik’s iPhone"
+            "qty" : 0.038772267533674153
           },
           {
             "qty" : 0.014400465018839324,
@@ -2178,8 +2895,8 @@
             "date" : "2026-12-15 19:37:00 +0530"
           },
           {
-            "qty" : 0.01451779299788177,
             "date" : "2026-12-15 21:00:00 +0530",
+            "qty" : 0.01451779299788177,
             "source" : "Hardik’s iPhone"
           },
           {
@@ -2188,33 +2905,33 @@
             "qty" : 0.010111296886578202
           },
           {
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 22:16:00 +0530",
-            "qty" : 0.019877886784833557,
-            "source" : "Hardik’s iPhone"
+            "qty" : 0.019877886784833557
           },
           {
-            "qty" : 0.031662907760882653,
             "source" : "Hardik’s iPhone",
+            "qty" : 0.031662907760882653,
             "date" : "2026-12-15 22:17:00 +0530"
           },
           {
-            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 22:18:00 +0530",
-            "qty" : 0.031662907760882653
+            "qty" : 0.031662907760882653,
+            "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 0.031662907760882653,
             "source" : "Hardik’s iPhone",
+            "qty" : 0.031662907760882653,
             "date" : "2026-12-15 22:19:00 +0530"
           },
           {
-            "date" : "2026-12-15 22:20:00 +0530",
             "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 22:20:00 +0530",
             "qty" : 0.031662907760882653
           },
           {
-            "source" : "Hardik’s iPhone",
             "qty" : 0.028430504695635048,
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 22:21:00 +0530"
           },
           {
@@ -2238,13 +2955,13 @@
             "date" : "2026-12-15 22:38:00 +0530"
           },
           {
+            "qty" : 0.027691598126791936,
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 22:39:00 +0530",
-            "qty" : 0.027691598126791936
+            "date" : "2026-12-15 22:39:00 +0530"
           },
           {
-            "date" : "2026-12-15 22:52:00 +0530",
             "qty" : 0.011382257926055702,
+            "date" : "2026-12-15 22:52:00 +0530",
             "source" : "Hardik’s iPhone"
           },
           {
@@ -2254,18 +2971,18 @@
           },
           {
             "date" : "2026-12-15 23:07:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 0.0017789864255068543
+            "qty" : 0.0017789864255068543,
+            "source" : "Hardik’s iPhone"
           },
           {
-            "date" : "2026-12-15 23:08:00 +0530",
             "qty" : 0.020232316064305367,
+            "date" : "2026-12-15 23:08:00 +0530",
             "source" : "Hardik’s iPhone"
           },
           {
             "date" : "2026-12-15 23:09:00 +0530",
-            "qty" : 0.020232316064305367,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "qty" : 0.020232316064305367
           },
           {
             "source" : "Hardik’s iPhone",
@@ -2273,19 +2990,19 @@
             "qty" : 0.020232316064305363
           },
           {
-            "date" : "2026-12-15 23:11:00 +0530",
+            "qty" : 0.02023231606430536,
             "source" : "Hardik’s iPhone",
-            "qty" : 0.02023231606430536
+            "date" : "2026-12-15 23:11:00 +0530"
           },
           {
-            "source" : "Hardik’s iPhone",
             "qty" : 0.01384007783613918,
-            "date" : "2026-12-15 23:12:00 +0530"
+            "date" : "2026-12-15 23:12:00 +0530",
+            "source" : "Hardik’s iPhone"
           },
           {
+            "qty" : 0.020754259742822544,
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 23:18:00 +0530",
-            "qty" : 0.020754259742822544
+            "date" : "2026-12-15 23:18:00 +0530"
           },
           {
             "qty" : 0.026715659297629819,
@@ -2293,14 +3010,14 @@
             "date" : "2026-12-15 23:19:00 +0530"
           },
           {
+            "date" : "2026-12-15 23:20:00 +0530",
             "source" : "Hardik’s iPhone",
-            "qty" : 0.026715659297629823,
-            "date" : "2026-12-15 23:20:00 +0530"
+            "qty" : 0.026715659297629823
           },
           {
-            "date" : "2026-12-15 23:21:00 +0530",
             "qty" : 0.026715659297629819,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 23:21:00 +0530"
           },
           {
             "qty" : 0.026715659297629819,
@@ -2308,63 +3025,63 @@
             "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 0.026715659297629816,
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 23:23:00 +0530"
+            "date" : "2026-12-15 23:23:00 +0530",
+            "qty" : 0.026715659297629816
+          },
+          {
+            "date" : "2026-12-15 23:24:00 +0530",
+            "source" : "Hardik’s iPhone",
+            "qty" : 0.026715659297629819
           },
           {
             "source" : "Hardik’s iPhone",
-            "qty" : 0.026715659297629819,
-            "date" : "2026-12-15 23:24:00 +0530"
-          },
-          {
             "date" : "2026-12-15 23:25:00 +0530",
-            "source" : "Hardik’s iPhone",
             "qty" : 0.026715659297629823
           },
           {
+            "source" : "Hardik’s iPhone",
             "qty" : 0.026715659297629819,
-            "date" : "2026-12-15 23:26:00 +0530",
-            "source" : "Hardik’s iPhone"
+            "date" : "2026-12-15 23:26:00 +0530"
           },
           {
-            "date" : "2026-12-15 23:27:00 +0530",
             "qty" : 0.022774989613494945,
+            "date" : "2026-12-15 23:27:00 +0530",
             "source" : "Hardik’s iPhone"
           },
           {
             "date" : "2026-12-15 23:30:00 +0530",
-            "qty" : 0.014153914923855159,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "qty" : 0.014153914923855159
           },
           {
-            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 23:31:00 +0530",
-            "qty" : 0.01760120670513883
-          },
-          {
             "qty" : 0.01760120670513883,
-            "date" : "2026-12-15 23:32:00 +0530",
             "source" : "Hardik’s iPhone"
           },
           {
             "source" : "Hardik’s iPhone",
             "qty" : 0.01760120670513883,
-            "date" : "2026-12-15 23:33:00 +0530"
+            "date" : "2026-12-15 23:32:00 +0530"
+          },
+          {
+            "qty" : 0.01760120670513883,
+            "date" : "2026-12-15 23:33:00 +0530",
+            "source" : "Hardik’s iPhone"
           },
           {
             "date" : "2026-12-15 23:34:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 0.017601206705138827
+            "qty" : 0.017601206705138827,
+            "source" : "Hardik’s iPhone"
           },
           {
+            "qty" : 0.017601206705138827,
             "date" : "2026-12-15 23:35:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 0.017601206705138827
+            "source" : "Hardik’s iPhone"
           },
           {
-            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 23:36:00 +0530",
+            "source" : "Hardik’s iPhone",
             "qty" : 0.017601206705138827
           },
           {
@@ -2373,39 +3090,174 @@
             "source" : "Hardik’s iPhone"
           },
           {
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-16 00:25:00 +0530",
-            "qty" : 0.019060615187394884,
-            "source" : "Hardik’s iPhone"
+            "qty" : 0.019060615187394884
           },
           {
-            "qty" : 0.021483040759854584,
             "date" : "2026-12-16 00:26:00 +0530",
+            "qty" : 0.021483040759854584,
             "source" : "Hardik’s iPhone"
           },
           {
-            "source" : "Hardik’s iPhone",
             "date" : "2026-12-16 00:27:00 +0530",
-            "qty" : 0.021483040759854587
-          },
-          {
-            "date" : "2026-12-16 00:28:00 +0530",
             "qty" : 0.021483040759854587,
             "source" : "Hardik’s iPhone"
           },
           {
             "qty" : 0.021483040759854587,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-16 00:29:00 +0530"
+            "date" : "2026-12-16 00:28:00 +0530",
+            "source" : "Hardik’s iPhone"
           },
           {
+            "date" : "2026-12-16 00:29:00 +0530",
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-16 00:30:00 +0530",
             "qty" : 0.021483040759854587
           },
           {
+            "date" : "2026-12-16 00:30:00 +0530",
+            "qty" : 0.021483040759854587,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "date" : "2026-12-16 00:31:00 +0530",
             "qty" : 0.0062275615533454809,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "date" : "2026-12-16 08:14:00 +0530",
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-16 00:31:00 +0530"
+            "qty" : 0.0028646397883655464
+          },
+          {
+            "date" : "2026-12-16 08:15:00 +0530",
+            "source" : "Hardik’s iPhone",
+            "qty" : 0.0045043550143397133
+          },
+          {
+            "date" : "2026-12-16 08:16:00 +0530",
+            "source" : "Hardik’s iPhone",
+            "qty" : 0.0045043550143397133
+          },
+          {
+            "date" : "2026-12-16 08:17:00 +0530",
+            "qty" : 0.0045043550143397141,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "qty" : 0.0045043550143397133,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-16 08:18:00 +0530"
+          },
+          {
+            "date" : "2026-12-16 08:19:00 +0530",
+            "qty" : 0.0045043550143397133,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "qty" : 0.0045043550143397141,
+            "date" : "2026-12-16 08:20:00 +0530"
+          },
+          {
+            "date" : "2026-12-16 08:21:00 +0530",
+            "source" : "Hardik’s iPhone",
+            "qty" : 0.0045043550143397133
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-16 08:22:00 +0530",
+            "qty" : 0.0018814748555912831
+          },
+          {
+            "date" : "2026-12-16 08:27:00 +0530",
+            "qty" : 0.023419047861530186,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "qty" : 0.024944111216185397,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-16 08:28:00 +0530"
+          },
+          {
+            "qty" : 0.024944111216185401,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-16 08:29:00 +0530"
+          },
+          {
+            "date" : "2026-12-16 08:30:00 +0530",
+            "qty" : 0.024944111216185397,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "qty" : 0.024944111216185397,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-16 08:31:00 +0530"
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "qty" : 0.024944111216185394,
+            "date" : "2026-12-16 08:32:00 +0530"
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "qty" : 0.024944111216185394,
+            "date" : "2026-12-16 08:33:00 +0530"
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-16 08:34:00 +0530",
+            "qty" : 0.024944111216185397
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-16 08:35:00 +0530",
+            "qty" : 0.033719382542932719
+          },
+          {
+            "date" : "2026-12-16 08:36:00 +0530",
+            "source" : "Hardik’s iPhone",
+            "qty" : 0.004134897364056268
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-16 08:50:00 +0530",
+            "qty" : 0.023471058888828902
+          },
+          {
+            "date" : "2026-12-16 08:51:00 +0530",
+            "qty" : 0.026425395446826642,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "date" : "2026-12-16 08:52:00 +0530",
+            "qty" : 0.026425395446826639,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-16 08:53:00 +0530",
+            "qty" : 0.026425395446826636
+          },
+          {
+            "qty" : 0.026425395446826636,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-16 08:54:00 +0530"
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-16 08:55:00 +0530",
+            "qty" : 0.026425395446826632
+          },
+          {
+            "date" : "2026-12-16 08:56:00 +0530",
+            "qty" : 0.026425395446826629,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "qty" : 0.0093869825392177836,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-16 08:57:00 +0530"
           }
         ]
       },
@@ -2414,18 +3266,18 @@
         "units" : "%",
         "data" : [
           {
-            "date" : "2026-12-15 12:06:00 +0530",
             "qty" : 0,
-            "source" : "Hardik’s iPhone"
-          },
-          {
-            "date" : "2026-12-15 12:07:00 +0530",
             "source" : "Hardik’s iPhone",
-            "qty" : 0
+            "date" : "2026-12-15 12:06:00 +0530"
           },
           {
-            "date" : "2026-12-15 16:32:00 +0530",
+            "qty" : 0,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 12:07:00 +0530"
+          },
+          {
             "qty" : 15,
+            "date" : "2026-12-15 16:32:00 +0530",
             "source" : "Hardik’s iPhone"
           },
           {
@@ -2434,29 +3286,29 @@
             "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 0,
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 16:44:00 +0530"
+            "date" : "2026-12-15 16:44:00 +0530",
+            "qty" : 0
           },
           {
-            "qty" : 2,
             "date" : "2026-12-15 16:51:00 +0530",
-            "source" : "Hardik’s iPhone"
-          },
-          {
-            "date" : "2026-12-15 16:56:00 +0530",
             "qty" : 2,
             "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 0,
+            "qty" : 2,
+            "date" : "2026-12-15 16:56:00 +0530",
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "date" : "2026-12-15 17:01:00 +0530",
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 17:01:00 +0530"
+            "qty" : 0
           },
           {
             "date" : "2026-12-15 17:02:00 +0530",
-            "qty" : 0,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "qty" : 0
           },
           {
             "date" : "2026-12-15 19:36:00 +0530",
@@ -2464,19 +3316,19 @@
             "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 0,
             "date" : "2026-12-15 22:21:00 +0530",
+            "qty" : 0,
             "source" : "Hardik’s iPhone"
           },
           {
             "date" : "2026-12-15 22:37:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 0
+            "qty" : 0,
+            "source" : "Hardik’s iPhone"
           },
           {
             "source" : "Hardik’s iPhone",
-            "qty" : 0,
-            "date" : "2026-12-15 23:20:00 +0530"
+            "date" : "2026-12-15 23:20:00 +0530",
+            "qty" : 0
           },
           {
             "qty" : 0,
@@ -2484,8 +3336,18 @@
             "date" : "2026-12-15 23:21:00 +0530"
           },
           {
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 23:23:00 +0530",
-            "qty" : 8,
+            "qty" : 8
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "qty" : 0,
+            "date" : "2026-12-16 08:35:00 +0530"
+          },
+          {
+            "date" : "2026-12-16 08:51:00 +0530",
+            "qty" : 4,
             "source" : "Hardik’s iPhone"
           }
         ]
@@ -2496,33 +3358,33 @@
         "data" : [
           {
             "qty" : 30.5,
-            "date" : "2026-12-15 00:02:00 +0530",
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 00:02:00 +0530"
+          },
+          {
+            "qty" : 30.800000000000001,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 09:04:00 +0530"
+          },
+          {
+            "date" : "2026-12-15 10:07:00 +0530",
+            "qty" : 30.5,
             "source" : "Hardik’s iPhone"
           },
           {
-            "date" : "2026-12-15 09:04:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 30.800000000000001
-          },
-          {
-            "qty" : 30.5,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 10:07:00 +0530"
-          },
-          {
-            "qty" : 30.5,
             "date" : "2026-12-15 10:08:00 +0530",
+            "qty" : 30.5,
             "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 29.100000000000005,
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 10:13:00 +0530",
-            "source" : "Hardik’s iPhone"
+            "qty" : 29.100000000000005
           },
           {
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 10:22:00 +0530",
-            "qty" : 30.300000000000001,
-            "source" : "Hardik’s iPhone"
+            "qty" : 30.300000000000001
           },
           {
             "date" : "2026-12-15 11:23:00 +0530",
@@ -2530,9 +3392,9 @@
             "source" : "Hardik’s iPhone"
           },
           {
-            "date" : "2026-12-15 12:04:00 +0530",
             "qty" : 30.5,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 12:04:00 +0530"
           },
           {
             "date" : "2026-12-15 12:06:00 +0530",
@@ -2555,9 +3417,9 @@
             "source" : "Hardik’s iPhone"
           },
           {
-            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 13:34:00 +0530",
-            "qty" : 33.450000000000003
+            "qty" : 33.450000000000003,
+            "source" : "Hardik’s iPhone"
           },
           {
             "qty" : 31.25,
@@ -2566,13 +3428,13 @@
           },
           {
             "date" : "2026-12-15 16:25:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 30.099999999999998
+            "qty" : 30.099999999999998,
+            "source" : "Hardik’s iPhone"
           },
           {
+            "qty" : 31.5,
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 16:34:00 +0530",
-            "qty" : 31.5
+            "date" : "2026-12-15 16:34:00 +0530"
           },
           {
             "qty" : 31.600000000000001,
@@ -2581,23 +3443,23 @@
           },
           {
             "date" : "2026-12-15 16:44:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 26.5
+            "qty" : 26.5,
+            "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 28.100000000000001,
+            "date" : "2026-12-15 16:51:00 +0530",
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 16:51:00 +0530"
+            "qty" : 28.100000000000001
           },
           {
-            "qty" : 30.599999999999998,
             "date" : "2026-12-15 16:56:00 +0530",
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "qty" : 30.599999999999998
           },
           {
-            "date" : "2026-12-15 17:01:00 +0530",
             "qty" : 31,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 17:01:00 +0530"
           },
           {
             "date" : "2026-12-15 17:02:00 +0530",
@@ -2605,24 +3467,24 @@
             "source" : "Hardik’s iPhone"
           },
           {
-            "date" : "2026-12-15 18:17:00 +0530",
+            "qty" : 32.299999999999997,
             "source" : "Hardik’s iPhone",
-            "qty" : 32.299999999999997
+            "date" : "2026-12-15 18:17:00 +0530"
           },
           {
-            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 18:19:00 +0530",
-            "qty" : 30.099999999999998
-          },
-          {
-            "date" : "2026-12-15 19:25:00 +0530",
-            "qty" : 29.399999999999999,
+            "qty" : 30.099999999999998,
             "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 29.600000000000005,
+            "date" : "2026-12-15 19:25:00 +0530",
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 19:36:00 +0530"
+            "qty" : 29.399999999999999
+          },
+          {
+            "date" : "2026-12-15 19:36:00 +0530",
+            "qty" : 29.600000000000005,
+            "source" : "Hardik’s iPhone"
           },
           {
             "qty" : 30.5,
@@ -2630,9 +3492,9 @@
             "date" : "2026-12-15 22:19:00 +0530"
           },
           {
+            "date" : "2026-12-15 22:21:00 +0530",
             "qty" : 28.300000000000004,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 22:21:00 +0530"
+            "source" : "Hardik’s iPhone"
           },
           {
             "qty" : 30.699999999999999,
@@ -2640,44 +3502,44 @@
             "date" : "2026-12-15 22:37:00 +0530"
           },
           {
-            "date" : "2026-12-15 22:38:00 +0530",
             "source" : "Hardik’s iPhone",
-            "qty" : 31.399999999999999
+            "qty" : 31.399999999999999,
+            "date" : "2026-12-15 22:38:00 +0530"
           },
           {
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 23:11:00 +0530",
-            "qty" : 31.199999999999999,
-            "source" : "Hardik’s iPhone"
+            "qty" : 31.199999999999999
           },
           {
-            "date" : "2026-12-15 23:12:00 +0530",
+            "source" : "Hardik’s iPhone",
             "qty" : 30.100000000000001,
+            "date" : "2026-12-15 23:12:00 +0530"
+          },
+          {
+            "qty" : 32.349999999999994,
+            "date" : "2026-12-15 23:20:00 +0530",
             "source" : "Hardik’s iPhone"
           },
           {
+            "date" : "2026-12-15 23:21:00 +0530",
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 23:20:00 +0530",
-            "qty" : 32.349999999999994
-          },
-          {
-            "qty" : 32.100000000000001,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 23:21:00 +0530"
+            "qty" : 32.100000000000001
           },
           {
             "qty" : 31.100000000000001,
-            "date" : "2026-12-15 23:23:00 +0530",
-            "source" : "Hardik’s iPhone"
-          },
-          {
-            "date" : "2026-12-15 23:30:00 +0530",
-            "qty" : 31.900000000000002,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 23:23:00 +0530"
           },
           {
             "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 23:30:00 +0530",
+            "qty" : 31.900000000000002
+          },
+          {
             "date" : "2026-12-15 23:32:00 +0530",
-            "qty" : 30.800000000000001
+            "qty" : 30.800000000000001,
+            "source" : "Hardik’s iPhone"
           },
           {
             "source" : "Hardik’s iPhone",
@@ -2685,9 +3547,29 @@
             "date" : "2026-12-15 23:34:00 +0530"
           },
           {
-            "date" : "2026-12-16 00:29:00 +0530",
             "qty" : 28.800000000000004,
+            "date" : "2026-12-16 00:29:00 +0530",
             "source" : "Hardik’s iPhone"
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-16 08:32:00 +0530",
+            "qty" : 29.699999999999999
+          },
+          {
+            "date" : "2026-12-16 08:34:00 +0530",
+            "source" : "Hardik’s iPhone",
+            "qty" : 29.799999999999997
+          },
+          {
+            "qty" : 28.899999999999999,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-16 08:35:00 +0530"
+          },
+          {
+            "date" : "2026-12-16 08:51:00 +0530",
+            "source" : "Hardik’s iPhone",
+            "qty" : 29.199999999999999
           }
         ]
       },
@@ -2696,9 +3578,9 @@
         "units" : "km\/hr",
         "data" : [
           {
+            "qty" : 3.7799999999999998,
             "date" : "2026-12-15 00:02:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 3.7799999999999998
+            "source" : "Hardik’s iPhone"
           },
           {
             "date" : "2026-12-15 09:04:00 +0530",
@@ -2707,73 +3589,73 @@
           },
           {
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 10:07:00 +0530",
-            "qty" : 3.5999999999999996
+            "qty" : 3.5999999999999996,
+            "date" : "2026-12-15 10:07:00 +0530"
           },
           {
-            "date" : "2026-12-15 10:08:00 +0530",
             "qty" : 3.7439999999999998,
+            "date" : "2026-12-15 10:08:00 +0530",
             "source" : "Hardik’s iPhone"
           },
           {
+            "qty" : 4.2119999999999997,
             "date" : "2026-12-15 10:13:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 4.2119999999999997
-          },
-          {
-            "qty" : 3.8159999999999998,
-            "date" : "2026-12-15 10:22:00 +0530",
             "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 3.7079999999999997,
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 11:23:00 +0530"
+            "date" : "2026-12-15 10:22:00 +0530",
+            "qty" : 3.8159999999999998
           },
           {
-            "date" : "2026-12-15 12:04:00 +0530",
+            "date" : "2026-12-15 11:23:00 +0530",
+            "qty" : 3.7079999999999997,
+            "source" : "Hardik’s iPhone"
+          },
+          {
             "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 12:04:00 +0530",
             "qty" : 3.4559999999999995
           },
           {
-            "date" : "2026-12-15 12:06:00 +0530",
             "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 12:06:00 +0530",
             "qty" : 4.2479999999999993
           },
           {
             "qty" : 4.1039999999999992,
-            "date" : "2026-12-15 12:07:00 +0530",
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 12:07:00 +0530"
           },
           {
-            "date" : "2026-12-15 13:18:00 +0530",
             "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 13:18:00 +0530",
             "qty" : 3.5639999999999996
           },
           {
+            "date" : "2026-12-15 13:33:00 +0530",
             "qty" : 2.5919999999999996,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 13:33:00 +0530"
+            "source" : "Hardik’s iPhone"
           },
           {
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 13:34:00 +0530",
-            "qty" : 2.5379999999999998
+            "qty" : 2.5379999999999998,
+            "date" : "2026-12-15 13:34:00 +0530"
           },
           {
-            "date" : "2026-12-15 13:35:00 +0530",
             "qty" : 2.5199999999999996,
+            "date" : "2026-12-15 13:35:00 +0530",
             "source" : "Hardik’s iPhone"
           },
           {
             "qty" : 3.4019999999999997,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 13:36:00 +0530"
+            "date" : "2026-12-15 13:36:00 +0530",
+            "source" : "Hardik’s iPhone"
           },
           {
-            "date" : "2026-12-15 16:25:00 +0530",
             "source" : "Hardik’s iPhone",
-            "qty" : 3.7799999999999998
+            "qty" : 3.7799999999999998,
+            "date" : "2026-12-15 16:25:00 +0530"
           },
           {
             "qty" : 3.0239999999999996,
@@ -2781,8 +3663,8 @@
             "date" : "2026-12-15 16:32:00 +0530"
           },
           {
-            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 16:34:00 +0530",
+            "source" : "Hardik’s iPhone",
             "qty" : 2.8799999999999999
           },
           {
@@ -2791,44 +3673,44 @@
             "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 5.3999999999999995,
+            "date" : "2026-12-15 16:44:00 +0530",
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 16:44:00 +0530"
+            "qty" : 5.3999999999999995
           },
           {
-            "date" : "2026-12-15 16:51:00 +0530",
             "qty" : 4.7519999999999998,
+            "date" : "2026-12-15 16:51:00 +0530",
             "source" : "Hardik’s iPhone"
           },
           {
             "date" : "2026-12-15 16:56:00 +0530",
-            "qty" : 3.5639999999999996,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "qty" : 3.5639999999999996
           },
           {
             "qty" : 3.3839999999999995,
-            "date" : "2026-12-15 17:01:00 +0530",
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 17:01:00 +0530"
           },
           {
             "date" : "2026-12-15 17:02:00 +0530",
-            "qty" : 4.032,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "qty" : 4.032
           },
           {
-            "date" : "2026-12-15 18:17:00 +0530",
             "qty" : 2.7719999999999998,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 18:17:00 +0530"
           },
           {
-            "date" : "2026-12-15 18:19:00 +0530",
             "qty" : 4.0679999999999996,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 18:19:00 +0530"
           },
           {
             "qty" : 4.2839999999999998,
-            "date" : "2026-12-15 19:25:00 +0530",
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 19:25:00 +0530"
           },
           {
             "source" : "Hardik’s iPhone",
@@ -2836,49 +3718,49 @@
             "qty" : 4.0679999999999996
           },
           {
-            "source" : "Hardik’s iPhone",
             "qty" : 3.6359999999999997,
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 22:19:00 +0530"
           },
           {
             "source" : "Hardik’s iPhone",
-            "qty" : 4.7160000000000002,
-            "date" : "2026-12-15 22:21:00 +0530"
+            "date" : "2026-12-15 22:21:00 +0530",
+            "qty" : 4.7160000000000002
           },
           {
+            "date" : "2026-12-15 22:37:00 +0530",
             "qty" : 3.4559999999999995,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 22:37:00 +0530"
+            "source" : "Hardik’s iPhone"
           },
           {
             "qty" : 2.1959999999999997,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 22:38:00 +0530"
+            "date" : "2026-12-15 22:38:00 +0530",
+            "source" : "Hardik’s iPhone"
           },
           {
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 23:11:00 +0530",
-            "qty" : 3.3119999999999998,
-            "source" : "Hardik’s iPhone"
+            "qty" : 3.3119999999999998
           },
           {
-            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 23:12:00 +0530",
             "qty" : 3.5999999999999996,
-            "date" : "2026-12-15 23:12:00 +0530"
+            "source" : "Hardik’s iPhone"
           },
           {
+            "date" : "2026-12-15 23:20:00 +0530",
             "qty" : 3.0239999999999996,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 23:20:00 +0530"
+            "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 3.2039999999999997,
             "date" : "2026-12-15 23:21:00 +0530",
+            "qty" : 3.2039999999999997,
             "source" : "Hardik’s iPhone"
           },
           {
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 23:23:00 +0530",
-            "qty" : 3.3839999999999995,
-            "source" : "Hardik’s iPhone"
+            "qty" : 3.3839999999999995
           },
           {
             "date" : "2026-12-15 23:30:00 +0530",
@@ -2891,14 +3773,34 @@
             "qty" : 3.5999999999999996
           },
           {
+            "date" : "2026-12-15 23:34:00 +0530",
             "qty" : 3.5999999999999996,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 23:34:00 +0530"
+            "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 4.5359999999999996,
             "source" : "Hardik’s iPhone",
+            "qty" : 4.5359999999999996,
             "date" : "2026-12-16 00:29:00 +0530"
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-16 08:32:00 +0530",
+            "qty" : 3.96
+          },
+          {
+            "date" : "2026-12-16 08:34:00 +0530",
+            "qty" : 3.8519999999999999,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "date" : "2026-12-16 08:35:00 +0530",
+            "qty" : 4.5720000000000001,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "date" : "2026-12-16 08:51:00 +0530",
+            "qty" : 4.4279999999999999,
+            "source" : "Hardik’s iPhone"
           }
         ]
       },
@@ -2908,33 +3810,33 @@
         "data" : [
           {
             "date" : "2026-12-15 00:02:00 +0530",
-            "qty" : 57.999999999999993,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "qty" : 57.999999999999993
           },
           {
+            "date" : "2026-12-15 09:04:00 +0530",
             "qty" : 54,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 09:04:00 +0530"
-          },
-          {
-            "date" : "2026-12-15 10:07:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 60
-          },
-          {
-            "date" : "2026-12-15 10:08:00 +0530",
-            "qty" : 55,
             "source" : "Hardik’s iPhone"
+          },
+          {
+            "qty" : 60,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 10:07:00 +0530"
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 10:08:00 +0530",
+            "qty" : 55
           },
           {
             "qty" : 65,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 10:13:00 +0530"
+            "date" : "2026-12-15 10:13:00 +0530",
+            "source" : "Hardik’s iPhone"
           },
           {
-            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 10:22:00 +0530",
             "qty" : 56.000000000000007,
-            "date" : "2026-12-15 10:22:00 +0530"
+            "source" : "Hardik’s iPhone"
           },
           {
             "qty" : 57.999999999999993,
@@ -2942,9 +3844,9 @@
             "date" : "2026-12-15 11:23:00 +0530"
           },
           {
+            "qty" : 56.999999999999993,
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 12:04:00 +0530",
-            "qty" : 56.999999999999993
+            "date" : "2026-12-15 12:04:00 +0530"
           },
           {
             "qty" : 69,
@@ -2957,9 +3859,9 @@
             "date" : "2026-12-15 12:07:00 +0530"
           },
           {
-            "date" : "2026-12-15 13:18:00 +0530",
             "qty" : 54,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 13:18:00 +0530"
           },
           {
             "source" : "Hardik’s iPhone",
@@ -2967,8 +3869,8 @@
             "qty" : 54
           },
           {
-            "date" : "2026-12-15 13:34:00 +0530",
             "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 13:34:00 +0530",
             "qty" : 53.5
           },
           {
@@ -2977,34 +3879,34 @@
             "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 62,
             "date" : "2026-12-15 13:36:00 +0530",
+            "qty" : 62,
             "source" : "Hardik’s iPhone"
           },
           {
+            "date" : "2026-12-15 16:25:00 +0530",
             "qty" : 56.999999999999993,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 16:25:00 +0530"
+            "source" : "Hardik’s iPhone"
           },
           {
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 16:32:00 +0530",
-            "qty" : 56.999999999999993,
-            "source" : "Hardik’s iPhone"
+            "qty" : 56.999999999999993
           },
           {
-            "date" : "2026-12-15 16:34:00 +0530",
             "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 16:34:00 +0530",
             "qty" : 54
           },
           {
-            "qty" : 55,
             "source" : "Hardik’s iPhone",
+            "qty" : 55,
             "date" : "2026-12-15 16:40:00 +0530"
           },
           {
-            "source" : "Hardik’s iPhone",
+            "qty" : 77,
             "date" : "2026-12-15 16:44:00 +0530",
-            "qty" : 77
+            "source" : "Hardik’s iPhone"
           },
           {
             "date" : "2026-12-15 16:51:00 +0530",
@@ -3012,24 +3914,24 @@
             "source" : "Hardik’s iPhone"
           },
           {
+            "date" : "2026-12-15 16:56:00 +0530",
             "qty" : 58.999999999999993,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 16:56:00 +0530"
+            "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 54,
             "date" : "2026-12-15 17:01:00 +0530",
+            "qty" : 54,
             "source" : "Hardik’s iPhone"
           },
           {
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 17:02:00 +0530",
-            "qty" : 66
+            "qty" : 66,
+            "date" : "2026-12-15 17:02:00 +0530"
           },
           {
+            "source" : "Hardik’s iPhone",
             "date" : "2026-12-15 18:17:00 +0530",
-            "qty" : 44,
-            "source" : "Hardik’s iPhone"
+            "qty" : 44
           },
           {
             "date" : "2026-12-15 18:19:00 +0530",
@@ -3043,13 +3945,13 @@
           },
           {
             "date" : "2026-12-15 19:36:00 +0530",
-            "qty" : 62,
-            "source" : "Hardik’s iPhone"
+            "source" : "Hardik’s iPhone",
+            "qty" : 62
           },
           {
             "date" : "2026-12-15 22:19:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 57.999999999999993
+            "qty" : 57.999999999999993,
+            "source" : "Hardik’s iPhone"
           },
           {
             "date" : "2026-12-15 22:21:00 +0530",
@@ -3057,8 +3959,8 @@
             "source" : "Hardik’s iPhone"
           },
           {
-            "qty" : 58.999999999999993,
             "source" : "Hardik’s iPhone",
+            "qty" : 58.999999999999993,
             "date" : "2026-12-15 22:37:00 +0530"
           },
           {
@@ -3067,49 +3969,69 @@
             "qty" : 41
           },
           {
+            "qty" : 56.000000000000007,
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 23:11:00 +0530",
-            "qty" : 56.000000000000007
+            "date" : "2026-12-15 23:11:00 +0530"
           },
           {
-            "qty" : 58,
+            "date" : "2026-12-15 23:12:00 +0530",
             "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 23:12:00 +0530"
+            "qty" : 58
           },
           {
+            "date" : "2026-12-15 23:20:00 +0530",
             "qty" : 54,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 23:20:00 +0530"
-          },
-          {
-            "date" : "2026-12-15 23:21:00 +0530",
-            "source" : "Hardik’s iPhone",
-            "qty" : 56.000000000000007
-          },
-          {
-            "date" : "2026-12-15 23:23:00 +0530",
-            "qty" : 56.999999999999993,
             "source" : "Hardik’s iPhone"
           },
           {
+            "qty" : 56.000000000000007,
+            "date" : "2026-12-15 23:21:00 +0530",
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 23:23:00 +0530",
+            "qty" : 56.999999999999993
+          },
+          {
             "qty" : 56.999999999999993,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 23:30:00 +0530"
-          },
-          {
-            "qty" : 60,
-            "source" : "Hardik’s iPhone",
-            "date" : "2026-12-15 23:32:00 +0530"
+            "date" : "2026-12-15 23:30:00 +0530",
+            "source" : "Hardik’s iPhone"
           },
           {
             "source" : "Hardik’s iPhone",
+            "date" : "2026-12-15 23:32:00 +0530",
+            "qty" : 60
+          },
+          {
+            "qty" : 64,
             "date" : "2026-12-15 23:34:00 +0530",
-            "qty" : 64
+            "source" : "Hardik’s iPhone"
           },
           {
             "qty" : 67,
             "date" : "2026-12-16 00:29:00 +0530",
             "source" : "Hardik’s iPhone"
+          },
+          {
+            "date" : "2026-12-16 08:32:00 +0530",
+            "qty" : 60,
+            "source" : "Hardik’s iPhone"
+          },
+          {
+            "qty" : 67,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-16 08:34:00 +0530"
+          },
+          {
+            "source" : "Hardik’s iPhone",
+            "qty" : 68,
+            "date" : "2026-12-16 08:35:00 +0530"
+          },
+          {
+            "qty" : 71,
+            "source" : "Hardik’s iPhone",
+            "date" : "2026-12-16 08:51:00 +0530"
           }
         ]
       }
